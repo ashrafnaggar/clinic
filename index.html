@@ -171,6 +171,39 @@
     color:var(--muted);
   }
 
+  /* ---------- video buttons ---------- */
+  .videos{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:12px;
+  }
+  .video{
+    display:inline-flex;
+    align-items:center;
+    gap:4px;
+    padding:7px 6px;
+    border:1px solid #d5e3e1;
+    border-radius:9px;
+    background:#fbfdfd;
+    color:var(--teal-dark);
+    font-size:13px;
+    font-weight:600;
+    line-height:1.3;
+    text-decoration:none;
+  }
+  .video svg{width:13px;height:13px;flex:none;fill:currentColor;opacity:.85}
+  .video .dur{
+    padding-inline-start:4px;
+    border-inline-start:1px solid #dbe7e5;
+    color:var(--muted);
+    font-size:12px;
+    font-weight:600;
+    direction:ltr;
+    unicode-bidi:isolate;
+  }
+  .video:active{background:#eef5f5}
+
   /* ---------- clinic ---------- */
   .clinic{
     margin:0;
@@ -296,7 +329,12 @@
         <div><dt>في المنزل</dt><dd>حافظ على الحركة والمشي، وارفع الساقين عند الجلوس أو النوم، وقلل الوقوف الطويل. استخدم الجوارب الضاغطة إذا وصفها لك الطبيب فقط.</dd></div>
         <div class="urgent"><dt>توجه فوراً إلى الطوارئ إذا</dt><dd>حدث نزيف من الوريد، أو ظهرت قرحة أو جرح مفتوح، أو تورم مفاجئ مع ألم وسخونة في الساق.</dd></div>
       </dl>
-        </li>
+              <div class="videos">
+        <a class="video" href="https://www.youtube.com/watch?v=5O9Jg2tSyLM" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">2:44</span></a>
+        <a class="video" href="https://www.youtube.com/watch?v=LTi7Jq91kmM" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">4:56</span></a>
+        <a class="video" href="https://www.youtube.com/watch?v=hNUwbfnnFdw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">6:04</span></a>
+      </div>
+      </li>
         <li>
           <h3>تجلط الأوردة العميقة</h3>
           <p>جلطة داخل الأوردة العميقة، وغالبًا في الساق.</p>
@@ -305,7 +343,11 @@
         <div><dt>في المنزل</dt><dd>لا تضغط على الساق المصابة ولا تعمل مساجاً لها، واتبع الخطة العلاجية كما يحددها الطبيب. تحرك قدر ما يسمح به الطبيب، ولا تفوّت مواعيد المتابعة والتحاليل.</dd></div>
         <div class="urgent"><dt>اذهب فوراً إلى الطوارئ إذا</dt><dd>شعرت بضيق نفس مفاجئ، أو ألم في الصدر، أو كحة مصحوبة بدم، أو إغماء.</dd></div>
       </dl>
-        </li>
+              <div class="videos">
+        <a class="video" href="https://www.youtube.com/watch?v=1dlYA026cGo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">6:39</span></a>
+        <a class="video" href="https://www.youtube.com/watch?v=4BnVJEEOWBs" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">5:11</span></a>
+      </div>
+      </li>
         <li>
           <h3>انسداد الشرايين الطرفية</h3>
           <p>ضيق أو انسداد في شرايين الساقين يقلل تدفق الدم.</p>
@@ -323,7 +365,11 @@
         <div><dt>في المنزل</dt><dd>تابع ضغط الدم والسكر حسب تعليمات الطبيب، ولا تغيّر أي علاج بنفسك.</dd></div>
         <div class="urgent"><dt>اذهب فوراً إلى الطوارئ إذا</dt><dd>حدث أي من هذه الأعراض، وسجّل وقت بدايتها.</dd></div>
       </dl>
-        </li>
+              <div class="videos">
+        <a class="video" href="https://www.youtube.com/watch?v=k3BK0RUggqA" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">3:53</span></a>
+        <a class="video" href="https://www.youtube.com/watch?v=yoNJ2QN5x38" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">4:38</span></a>
+      </div>
+      </li>
         <li>
           <h3>تمدد الشريان الأورطي</h3>
           <p>اتساع غير طبيعي في الشريان الأورطي (الأبهر).</p>
@@ -332,7 +378,11 @@
         <div><dt>في المنزل</dt><dd>حافظ على ضغط الدم ضمن المعدل الذي يحدده الطبيب، وتوقف عن التدخين، وتجنب رفع الأثقال والدفع الشديد. لا تؤجل الأشعة والمتابعة التي يطلبها الطبيب.</dd></div>
         <div class="urgent"><dt>اذهب فوراً إلى الطوارئ إذا</dt><dd>حدث ألم شديد ومفاجئ في البطن أو الظهر أو الخاصرة، أو إغماء أو هبوط.</dd></div>
       </dl>
-        </li>
+              <div class="videos">
+        <a class="video" href="https://www.youtube.com/watch?v=m6lrMcFKD0M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">5:17</span></a>
+        <a class="video" href="https://www.youtube.com/watch?v=mwB55GIF2hw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">2:38</span></a>
+      </div>
+      </li>
         <li>
           <h3>منافذ الغسيل الكلوي</h3>
           <p>تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا).</p>
@@ -350,7 +400,11 @@
         <div><dt>في المنزل</dt><dd>افحص القدمين يومياً، واغسلهما وجففهما جيداً، ورطّب الجلد مع تجنب ما بين الأصابع. لا تمشِ حافياً، وارتدِ حذاءً مناسباً، ولا تعالج الكالو أو أظافر القدم بنفسك.</dd></div>
         <div class="urgent"><dt>توجه فوراً إلى الطوارئ إذا</dt><dd>ظهر جرح لا يلتئم، أو احمرار أو تورم أو سخونة، أو إفرازات، أو اسوداد، أو حمى.</dd></div>
       </dl>
-        </li>
+              <div class="videos">
+        <a class="video" href="https://www.youtube.com/watch?v=npMbY7CPsLw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">2:49</span></a>
+        <a class="video" href="https://www.youtube.com/watch?v=TVHingK-KpE" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">2:33</span></a>
+      </div>
+      </li>
       </ul>
       <p class="advice-note">هذه الإرشادات للتوعية ولا تُغني عن تقييم الطبيب.</p>
     </section>
