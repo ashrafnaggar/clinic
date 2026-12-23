@@ -6,467 +6,376 @@
 <title>د/ أشرف محمد أبوبكر النجار | جراحة الأوعية الدموية بأسيوط</title>
 <meta name="description" content="عيادة د/ أشرف محمد أبوبكر النجار، استشاري جراحة الأوعية الدموية بأسيوط: دوالي الساقين، تجلط الأوردة العميقة، انسداد الشرايين الطرفية، تضيق الشريان السباتي، تمدد الشريان الأورطي، منافذ الغسيل الكلوي، والقدم السكري.">
 <meta name="theme-color" content="#0d5c63">
-<!--
-  الصفحة مكتملة: لا توجد حقول ناقصة.
-  مكان رمز QR (اختياري) مشروح داخل قسم «العيادة» بالأسفل.
--->
 <style>
-  :root{
-    --ink:#12211f;
-    --muted:#4b605e;
-    --teal:#0d5c63;
-    --teal-dark:#0a4a50;
-    --line:#dde7e6;
-    --bg:#f6f9f8;
-    --card:#ffffff;
-    --wa:#0f7a52;
-    --radius:14px;
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0;
-    background:var(--bg);
-    color:var(--ink);
-    font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Geeza Pro","Traditional Arabic",Arial,sans-serif;
-    font-size:17px;
-    line-height:1.8;
-  }
-  .page{max-width:760px;margin:0 auto;padding:0 18px 44px}
-  a{color:var(--teal)}
-  a:focus-visible{outline:3px solid #8ec6c6;outline-offset:3px;border-radius:6px}
+:root{
+  --ink:#0d1b1d;
+  --muted:#586a6c;
+  --teal:#0d5c63;
+  --teal-deep:#08454a;
+  --tint:#f1f7f6;
+  --tint-line:#dcebe9;
+  --line:#e4eae9;
+  --bg:#fbfcfc;
+  --card:#ffffff;
+  --wa:#0f7a52;
+  --urgent:#a92a1f;
+  --urgent-tint:#fdf4f2;
+  --radius:18px;
+  --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Geeza Pro",Arial,system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.75;
+  padding-block-end:104px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--teal-deep)}
+a:focus-visible,button:focus-visible{outline:3px solid #7fbfc4;outline-offset:3px;border-radius:8px}
+h1,h2,h3{text-wrap:balance}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:20px}
 
-  /* ---------- hero ---------- */
-  .hero{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-top:4px solid var(--teal);
-    border-radius:var(--radius);
-    padding:26px 20px 24px;
-    margin-top:18px;
-  }
-  h1{
-    margin:0;
-    font-size:clamp(25px,6.6vw,36px);
-    line-height:1.45;
-    font-weight:700;
-    text-wrap:balance;
-  }
-  .role{
-    margin:.4em 0 0;
-    font-size:17px;
-    font-weight:600;
-    color:#23403d;
-    line-height:1.7;
-  }
-  .creds{
-    list-style:none;
-    margin:16px 0 0;
-    padding:13px 15px;
-    background:#f1f7f6;
-    border:1px solid #e0ecea;
-    border-radius:10px;
-    font-size:14.5px;
-    line-height:1.7;
-    color:#2b4441;
-  }
-  .creds li{
-    position:relative;
-    margin:0;
-    padding-inline-start:15px;
-    text-wrap:pretty;
-  }
-  .creds li + li{margin-top:6px}
-  .creds li::before{
-    content:"";
-    position:absolute;
-    inset-inline-start:0;
-    top:.68em;
-    width:5px;
-    height:5px;
-    border-radius:50%;
-    background:var(--teal);
-  }
-  .place{
-    margin:16px 0 0;
-    font-size:15px;
-    color:var(--muted);
-  }
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-block-end:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;font-size:14.5px;letter-spacing:-.01em;min-width:0}
+.brand .mark{width:27px;height:27px;border-radius:9px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:11.5px;font-weight:800;flex:none}
+.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang{display:inline-flex;gap:2px;padding:3px;background:var(--tint);border:1px solid var(--tint-line);border-radius:999px;flex:none}
+.lang button{border:0;background:transparent;font:inherit;font-size:12.5px;font-weight:700;color:var(--muted);padding:5px 11px;border-radius:999px;cursor:pointer;line-height:1.4}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--teal-deep);box-shadow:0 1px 3px rgba(9,40,43,.16)}
 
-  /* ---------- sections ---------- */
-  .section{margin-top:32px}
-  h2{
-    margin:0 0 14px;
-    font-size:19px;
-    font-weight:700;
-    color:var(--ink);
-  }
-  h2::after{
-    content:"";
-    display:block;
-    width:38px;
-    height:3px;
-    margin-top:9px;
-    border-radius:2px;
-    background:var(--teal);
-  }
+/* ---------- hero ---------- */
+.hero{padding-block:32px 8px}
+.pill{display:inline-flex;align-items:center;gap:7px;margin:0;padding:6px 12px;border-radius:999px;background:var(--tint);border:1px solid var(--tint-line);color:var(--teal-deep);font-size:11px;font-weight:800;line-height:1.5;text-transform:uppercase}
+html[dir="ltr"] .pill{letter-spacing:.13em}
+.hero h1{margin:16px 0 0;font-size:clamp(27px,7.2vw,46px);line-height:1.3;font-weight:800;letter-spacing:-.015em}
+.hero .role{margin:10px 0 0;font-size:clamp(16px,4.2vw,19px);font-weight:700;color:var(--teal-deep);line-height:1.6}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-block-start:22px}
 
-  /* ---------- conditions ---------- */
-  .conditions{
-    list-style:none;
-    margin:0;
-    padding:0;
-    display:grid;
-    gap:10px;
-  }
-  .conditions li{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-inline-start:3px solid var(--teal);
-    border-radius:12px;
-    padding:13px 16px;
-  }
-  .conditions h3{
-    margin:0 0 2px;
-    font-size:17px;
-    font-weight:700;
-    color:var(--teal-dark);
-    line-height:1.6;
-  }
-  .conditions p{
-    margin:0;
-    font-size:14.5px;
-    line-height:1.65;
-    color:var(--muted);
-  }
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:13px;font:inherit;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent;line-height:1.3}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.btn-call{background:var(--teal);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
 
-  /* ---------- patient advice ---------- */
-  .advice{
-    margin:12px 0 0;
-    padding:11px 0 0;
-    border-top:1px solid #eaf1f0;
-  }
-  .advice > div + div{margin-top:9px}
-  .advice dt{
-    font-size:12.5px;
-    font-weight:700;
-    line-height:1.6;
-    color:var(--teal);
-  }
-  .advice dd{
-    margin:1px 0 0;
-    font-size:14px;
-    line-height:1.75;
-    color:#3c5451;
-  }
-  .advice .urgent{
-    padding-inline-start:10px;
-    border-inline-start:2px solid #c4913f;
-  }
-  .advice .urgent dt{color:#8a5b12}
-  .advice-note{
-    margin:14px 0 0;
-    font-size:13.5px;
-    line-height:1.7;
-    color:var(--muted);
-  }
+/* ---------- sections ---------- */
+.section{padding-block:38px 4px}
+.section > h2{margin:14px 0 0;font-size:clamp(22px,5.4vw,34px);line-height:1.38;font-weight:800;letter-spacing:-.01em}
+.lede{margin:10px 0 0;color:var(--muted);font-size:15px;line-height:1.75;max-width:56ch}
 
-  /* ---------- video buttons ---------- */
-  .videos{
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px;
-    margin-top:12px;
-  }
-  .video{
-    display:inline-flex;
-    align-items:center;
-    gap:4px;
-    padding:7px 6px;
-    border:1px solid #d5e3e1;
-    border-radius:9px;
-    background:#fbfdfd;
-    color:var(--teal-dark);
-    font-size:13px;
-    font-weight:600;
-    line-height:1.3;
-    text-decoration:none;
-  }
-  .video svg{width:13px;height:13px;flex:none;fill:currentColor;opacity:.85}
-  .video .dur{
-    padding-inline-start:4px;
-    border-inline-start:1px solid #dbe7e5;
-    color:var(--muted);
-    font-size:12px;
-    font-weight:600;
-    direction:ltr;
-    unicode-bidi:isolate;
-  }
-  .video:active{background:#eef5f5}
+/* ---------- credential cards ---------- */
+.creds{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.cred{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;padding-inline-start:24px;overflow:hidden}
+.cred::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:5px;background:var(--teal)}
+.cred .kicker{margin:0;font-size:11.5px;font-weight:800;color:var(--teal);text-transform:uppercase}
+html[dir="ltr"] .cred .kicker{letter-spacing:.13em}
+.cred h3{margin:6px 0 0;font-size:16.5px;line-height:1.6;font-weight:700}
+.cred .meta{margin:9px 0 0;padding-block-start:9px;border-block-start:1px solid var(--line);font-size:13.5px;color:var(--muted);line-height:1.6}
 
-  /* ---------- clinic ---------- */
-  .clinic{
-    margin:0;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:var(--radius);
-    padding:4px 18px;
-  }
-  .clinic > div{
-    padding:14px 0;
-    border-bottom:1px solid var(--line);
-  }
-  .clinic > div:last-child{border-bottom:0}
-  .clinic dt{
-    font-size:13.5px;
-    color:var(--muted);
-    margin-bottom:2px;
-  }
-  .clinic dd{
-    margin:0;
-    font-weight:600;
-    overflow-wrap:anywhere;
-  }
-  .num{
-    direction:ltr;
-    unicode-bidi:isolate;
-    display:inline-block;
-    font-variant-numeric:tabular-nums;
-  }
+/* ---------- conditions ---------- */
+.conditions{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.cond{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.cond .head{display:flex;align-items:baseline;gap:10px}
+.cond .n{font-size:12px;font-weight:800;color:#8fa5a4;letter-spacing:.06em;font-variant-numeric:tabular-nums;flex:none}
+.cond h3{margin:0;font-size:18.5px;font-weight:800;line-height:1.45}
+.cond .desc{margin:6px 0 0;color:var(--muted);font-size:14.5px;line-height:1.7}
+.advice{margin:14px 0 0;display:grid;gap:11px}
+.advice > div{padding-inline-start:11px;border-inline-start:2px solid var(--tint-line)}
+.advice dt{font-size:11.5px;font-weight:800;color:var(--teal);text-transform:uppercase;line-height:1.6}
+html[dir="ltr"] .advice dt{letter-spacing:.1em}
+.advice dd{margin:3px 0 0;font-size:14.5px;line-height:1.75}
+.advice .urgent{border-inline-start-color:var(--urgent);background:var(--urgent-tint);border-radius:10px;padding:9px 11px}
+.advice .urgent dt{color:var(--urgent)}
+.videos{display:flex;flex-wrap:wrap;gap:8px;margin-block-start:14px}
+.video{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;border:1px solid var(--tint-line);background:#fff;color:var(--teal-deep);font-size:13px;font-weight:700;text-decoration:none;line-height:1.4}
+.video svg{width:13px;height:13px;fill:currentColor;flex:none}
+.video .dur{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
 
-  /* ---------- QR (الكتلة معطّلة حتى تصل الصورة) ---------- */
-  .qr{
-    margin-top:12px;
-    padding:16px;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:var(--radius);
-    text-align:center;
-  }
-  .qr img{
-    display:block;
-    width:140px;
-    height:auto;
-    margin:0 auto 8px;
-    image-rendering:pixelated;
-  }
-  .qr p{margin:0;font-size:13.5px;color:var(--muted)}
+/* ---------- clinic ---------- */
+.clinic{margin:22px 0 0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:4px 18px}
+.clinic > div{display:grid;gap:2px;padding-block:14px}
+.clinic > div + div{border-block-start:1px solid var(--line)}
+.clinic dt{font-size:11.5px;font-weight:800;color:var(--teal);text-transform:uppercase}
+html[dir="ltr"] .clinic dt{letter-spacing:.1em}
+.clinic dd{margin:0;font-size:15px;line-height:1.7}
+.clinic dd a{text-decoration:none;font-weight:700;font-variant-numeric:tabular-nums}
+.note{display:flex;gap:10px;margin:16px 0 0;padding:13px 14px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;font-size:13.5px;line-height:1.7;color:#2c4547}
+.note svg{width:16px;height:16px;fill:var(--teal);flex:none;margin-block-start:4px}
 
-  /* ---------- actions ---------- */
-  .actions{display:grid;gap:10px}
-  .btn{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:10px;
-    padding:15px 18px;
-    border-radius:12px;
-    border:1px solid transparent;
-    font-size:16.5px;
-    font-weight:700;
-    text-decoration:none;
-    line-height:1.4;
-  }
-  .btn svg{width:20px;height:20px;flex:none;fill:currentColor}
-  .btn-wa{background:var(--wa);color:#fff}
-  .btn-wa:active{background:#0b6543}
-  .btn-tel{background:var(--card);color:var(--teal);border-color:var(--teal)}
-  .btn-tel:active{background:#eef5f5}
-  .btn-map{background:var(--card);color:var(--teal);border-color:var(--teal)}
-  .btn-map:active{background:#eef5f5}
+footer{margin-block-start:44px;padding-block:24px 12px;border-block-start:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.7}
+footer p{margin:0 0 4px}
 
-  /* ---------- footer ---------- */
-  footer{
-    margin-top:36px;
-    padding-top:18px;
-    border-top:1px solid var(--line);
-    font-size:14px;
-    color:var(--muted);
-  }
-  footer p{margin:0 0 6px}
-  footer p:last-child{margin-bottom:0}
+/* ---------- dock + bubble ---------- */
+.dock{position:fixed;inset-inline:0;bottom:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-block-start:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.dock .inner{max-width:var(--wrap);margin-inline:auto;display:flex;gap:10px}
+.dock .btn{flex:1;padding:13px 6px;font-size:14px;white-space:nowrap;min-width:0}
+.dock .btn span{overflow:hidden;text-overflow:ellipsis}
+.bubble{position:fixed;inset-inline-end:14px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:41;width:50px;height:50px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(9,40,43,.24);text-decoration:none}
+.bubble svg{width:24px;height:24px;fill:currentColor}
 
-  @media (min-width:560px){
-    .conditions{grid-template-columns:1fr 1fr}
-    .actions{grid-template-columns:1fr 1fr}
-    .btn-map{grid-column:1 / -1}
-    .hero{padding:34px 30px 30px}
-    .page{padding:0 24px 56px}
-    .clinic > div{
-      display:grid;
-      grid-template-columns:104px 1fr;
-      gap:14px;
-      align-items:baseline;
-    }
-    .clinic dt{margin-bottom:0}
-  }
+@media (min-width:720px){
+  body{font-size:17px;padding-block-end:112px}
+  .creds{grid-template-columns:repeat(3,1fr)}
+  .clinic{padding-inline:24px}
+  .bubble{inset-inline-end:22px}
+}
+@media (min-width:920px){
+  .conditions{grid-template-columns:1fr 1fr}
+  .hero{padding-block:56px 14px}
+  .section{padding-block:52px 8px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<div class="page">
-
-  <header class="hero">
-    <h1>د/ أشرف محمد أبوبكر النجار</h1>
-    <p class="role">استشاري جراحة الأوعية الدموية</p>
-    <ul class="creds">
-      <li>دكتوراة في توسيع الشرايين والأوردة مع تركيب الدعامات وإذابة الجلطات</li>
-      <li>زميل جامعة بيروجيا - إيطاليا</li>
-      <li>أستاذ م. بكلية الطب - مستشفيات جامعة أسيوط</li>
-    </ul>
-    <p class="place">أسيوط، مصر</p>
-  </header>
-
-  <main>
-
-    <section class="section" aria-labelledby="conditions-title">
-      <h2 id="conditions-title">الحالات التي نعالجها</h2>
-      <ul class="conditions">
-        <li>
-          <h3>دوالي الساقين</h3>
-          <p>أوردة متسعة وظاهرة في الساقين.</p>
-      <dl class="advice">
-        <div><dt>راقب</dt><dd>تغير لون الجلد فوق الوريد، أو تصلب، أو سخونة، أو ألم مستمر.</dd></div>
-        <div><dt>في المنزل</dt><dd>حافظ على الحركة والمشي، وارفع الساقين عند الجلوس أو النوم، وقلل الوقوف الطويل. استخدم الجوارب الضاغطة إذا وصفها لك الطبيب فقط.</dd></div>
-        <div class="urgent"><dt>توجه فوراً إلى الطوارئ إذا</dt><dd>حدث نزيف من الوريد، أو ظهرت قرحة أو جرح مفتوح، أو تورم مفاجئ مع ألم وسخونة في الساق.</dd></div>
-      </dl>
-              <div class="videos">
-        <a class="video" href="https://www.youtube.com/watch?v=5O9Jg2tSyLM" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">2:44</span></a>
-        <a class="video" href="https://www.youtube.com/watch?v=LTi7Jq91kmM" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">4:56</span></a>
-        <a class="video" href="https://www.youtube.com/watch?v=hNUwbfnnFdw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">6:04</span></a>
-      </div>
-      </li>
-        <li>
-          <h3>تجلط الأوردة العميقة</h3>
-          <p>جلطة داخل الأوردة العميقة، وغالبًا في الساق.</p>
-      <dl class="advice">
-        <div><dt>راقب</dt><dd>تورماً في ساق واحدة، وألماً أو سخونة أو احمراراً في الساق.</dd></div>
-        <div><dt>في المنزل</dt><dd>لا تضغط على الساق المصابة ولا تعمل مساجاً لها، واتبع الخطة العلاجية كما يحددها الطبيب. تحرك قدر ما يسمح به الطبيب، ولا تفوّت مواعيد المتابعة والتحاليل.</dd></div>
-        <div class="urgent"><dt>اذهب فوراً إلى الطوارئ إذا</dt><dd>شعرت بضيق نفس مفاجئ، أو ألم في الصدر، أو كحة مصحوبة بدم، أو إغماء.</dd></div>
-      </dl>
-              <div class="videos">
-        <a class="video" href="https://www.youtube.com/watch?v=1dlYA026cGo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">6:39</span></a>
-        <a class="video" href="https://www.youtube.com/watch?v=4BnVJEEOWBs" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">5:11</span></a>
-      </div>
-      </li>
-        <li>
-          <h3>انسداد الشرايين الطرفية</h3>
-          <p>ضيق أو انسداد في شرايين الساقين يقلل تدفق الدم.</p>
-      <dl class="advice">
-        <div><dt>راقب</dt><dd>ألماً في الساق أو الفخذ يظهر مع المشي ويتوقف مع الراحة، أو برودة القدم أو تغير لونها. وراقب جروحاً لا تلتئم، أو ألماً في القدم عند الراحة أو أثناء النوم.</dd></div>
-        <div><dt>في المنزل</dt><dd>امشِ بانتظام قدر ما تستطيع، وتوقف عن التدخين، واعتنِ بالقدمين ولا تمشِ حافياً.</dd></div>
-        <div class="urgent"><dt>توجه فوراً إلى الطوارئ إذا</dt><dd>ظهر ألم شديد ومفاجئ في الساق أو القدم مع شحوب وبرودة وتنميل، أو ظهرت قرحة أو اسوداد.</dd></div>
-      </dl>
-        </li>
-        <li>
-          <h3>تضيق الشريان السباتي</h3>
-          <p>تضيق الشريان السباتي في الرقبة.</p>
-      <dl class="advice">
-        <div><dt>راقب</dt><dd>ضعفاً أو تنميلاً مفاجئاً في جانب واحد من الجسم، أو صعوبة في الكلام، أو فقدان رؤية في عين واحدة، ولو لدقائق. هذه الأعراض قد تختفي وحدها، لكنها تحتاج تقييماً سريعاً.</dd></div>
-        <div><dt>في المنزل</dt><dd>تابع ضغط الدم والسكر حسب تعليمات الطبيب، ولا تغيّر أي علاج بنفسك.</dd></div>
-        <div class="urgent"><dt>اذهب فوراً إلى الطوارئ إذا</dt><dd>حدث أي من هذه الأعراض، وسجّل وقت بدايتها.</dd></div>
-      </dl>
-              <div class="videos">
-        <a class="video" href="https://www.youtube.com/watch?v=k3BK0RUggqA" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">3:53</span></a>
-        <a class="video" href="https://www.youtube.com/watch?v=yoNJ2QN5x38" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">4:38</span></a>
-      </div>
-      </li>
-        <li>
-          <h3>تمدد الشريان الأورطي</h3>
-          <p>اتساع غير طبيعي في الشريان الأورطي (الأبهر).</p>
-      <dl class="advice">
-        <div><dt>راقب</dt><dd>كثير من الحالات لا تسبب أعراضاً ويكتشفها الطبيب بالأشعة. راقب أي نبض واضح في البطن أو ألم مستمر في البطن أو الظهر.</dd></div>
-        <div><dt>في المنزل</dt><dd>حافظ على ضغط الدم ضمن المعدل الذي يحدده الطبيب، وتوقف عن التدخين، وتجنب رفع الأثقال والدفع الشديد. لا تؤجل الأشعة والمتابعة التي يطلبها الطبيب.</dd></div>
-        <div class="urgent"><dt>اذهب فوراً إلى الطوارئ إذا</dt><dd>حدث ألم شديد ومفاجئ في البطن أو الظهر أو الخاصرة، أو إغماء أو هبوط.</dd></div>
-      </dl>
-              <div class="videos">
-        <a class="video" href="https://www.youtube.com/watch?v=m6lrMcFKD0M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">5:17</span></a>
-        <a class="video" href="https://www.youtube.com/watch?v=mwB55GIF2hw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">2:38</span></a>
-      </div>
-      </li>
-        <li>
-          <h3>منافذ الغسيل الكلوي</h3>
-          <p>تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا).</p>
-      <dl class="advice">
-        <div><dt>راقب يومياً</dt><dd>النبض أو الاهتزاز في المنفذ، وسلامة الجلد حوله، وأي تورم أو احمرار أو ألم في الذراع.</dd></div>
-        <div><dt>في المنزل</dt><dd>تحسس المنفذ كل يوم، وحافظ على نظافته، ولا تقيس ضغط الدم على الذراع التي بها المنفذ ولا تسحب منها دماً. لا تحمل أوزاناً ثقيلة بالذراع، ولا تنم عليها، وأخبر فريق الغسيل بأي تغير.</dd></div>
-        <div class="urgent"><dt>توجه فوراً إلى الطوارئ إذا</dt><dd>اختفى النبض من المنفذ، أو لم يتوقف النزيف بالضغط المباشر، أو ظهر احمرار أو سخونة أو صديد، أو بردت اليد وازرقّت.</dd></div>
-      </dl>
-        </li>
-        <li>
-          <h3>القدم السكري</h3>
-          <p>تقييم التروية الدموية والتقرحات في القدم.</p>
-      <dl class="advice">
-        <div><dt>راقب قدميك كل يوم</dt><dd>جروحاً أو فقاعات أو احمراراً أو تصلباً في الجلد أو تغيراً في اللون، وبين الأصابع.</dd></div>
-        <div><dt>في المنزل</dt><dd>افحص القدمين يومياً، واغسلهما وجففهما جيداً، ورطّب الجلد مع تجنب ما بين الأصابع. لا تمشِ حافياً، وارتدِ حذاءً مناسباً، ولا تعالج الكالو أو أظافر القدم بنفسك.</dd></div>
-        <div class="urgent"><dt>توجه فوراً إلى الطوارئ إذا</dt><dd>ظهر جرح لا يلتئم، أو احمرار أو تورم أو سخونة، أو إفرازات، أو اسوداد، أو حمى.</dd></div>
-      </dl>
-              <div class="videos">
-        <a class="video" href="https://www.youtube.com/watch?v=npMbY7CPsLw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">2:49</span></a>
-        <a class="video" href="https://www.youtube.com/watch?v=TVHingK-KpE" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>شاهد الفيديو <span class="dur">2:33</span></a>
-      </div>
-      </li>
-      </ul>
-      <p class="advice-note">هذه الإرشادات للتوعية ولا تُغني عن تقييم الطبيب.</p>
-    </section>
-
-    <section class="section" aria-labelledby="clinic-title">
-      <h2 id="clinic-title">العيادة</h2>
-      <dl class="clinic">
-        <div>
-          <dt>العنوان</dt>
-          <dd>أسيوط - برج الشيماء، ميدان المحطة، الدور الأرضي، بجوار صيدلية الشيماء</dd>
-        </div>
-        <div>
-          <dt>الهاتف</dt>
-          <dd><a class="num" href="tel:201066721298">01066721298</a></dd>
-        </div>
-        <div>
-          <dt>واتساب</dt>
-          <dd><a class="num" href="https://wa.me/201035248555" rel="noopener noreferrer">01035248555</a></dd>
-        </div>
-        <div>
-          <dt>مواعيد العمل</dt>
-          <dd>السبت والأحد والاثنين، من 3:00 عصراً إلى 6:00 مساءً</dd>
-        </div>
-      </dl>
-
-      <!--
-        مكان رمز QR: أزل التعليق عن الكتلة التالية بعد وضع الصورة.
-        لكي تبقى الصفحة ملفًا واحدًا: حوّل صورة PNG إلى base64 وضع النص مكان PASTE_BASE64_HERE.
-        (يمكن استخدام أي أداة تحويل محلية؛ لا حاجة لأي رابط خارجي.)
-        ملاحظة: إذا كان الرمز يشير إلى رابط هذه الصفحة، فأدخله بعد نشرها على GitHub Pages.
-        <div class="qr">
-          <img src="data:image/png;base64,PASTE_BASE64_HERE" alt="رمز QR لصفحة العيادة" width="140" height="140">
-          <p>امسح الرمز للوصول إلى الصفحة</p>
-        </div>
-      -->
-    </section>
-
-    <section class="section" aria-labelledby="contact-title">
-      <h2 id="contact-title">للحجز والاستفسار</h2>
-      <div class="actions">
-        <a class="btn btn-wa" href="https://wa.me/201035248555" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.24 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01s-.43.06-.66.31c-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
-          تواصل على واتساب
-        </a>
-        <a class="btn btn-tel" href="tel:201066721298">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-          اتصل بالعيادة
-        </a>
-        <a class="btn btn-map" href="https://maps.app.goo.gl/vAciWubGAVUQPumz9" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
-          الاتجاهات على الخريطة
-        </a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>عيادة جراحة الأوعية الدموية في أسيوط</p>
-    <p>هذه الصفحة للتعريف بالعيادة، ولا تُغني عن استشارة الطبيب المختص.</p>
-  </footer>
-
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true" data-ar="أ.ن" data-en="AE">أ.ن</span><span data-ar="د/ أشرف النجار" data-en="Dr. Ashraf Elnaggar">د/ أشرف النجار</span></a>
+    <div class="lang" role="group" aria-label="اللغة / Language">
+      <button type="button" id="btn-ar" lang="ar" aria-pressed="true">عربي</button>
+      <button type="button" id="btn-en" lang="en" aria-pressed="false">English</button>
+    </div>
+  </div>
 </div>
+
+<main id="top">
+  <section class="hero wrap">
+    <p class="pill" data-ar="أسيوط، مصر" data-en="Assiut, Egypt">أسيوط، مصر</p>
+    <h1 data-ar="د/ أشرف محمد أبوبكر النجار" data-en="Dr. Ashraf Mohamed Abobakr Elnaggar">د/ أشرف محمد أبوبكر النجار</h1>
+    <p class="role" data-ar="استشاري جراحة الأوعية الدموية" data-en="Consultant Vascular Surgeon">استشاري جراحة الأوعية الدموية</p>
+    <div class="cta">
+      <a class="btn btn-call" href="tel:201066721298">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        <span data-ar="اتصل بالعيادة" data-en="Call the clinic">اتصل بالعيادة</span>
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/201035248555" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.24 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01s-.43.06-.66.31c-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+        <span data-ar="احجز على واتساب" data-en="Book on WhatsApp">احجز على واتساب</span>
+      </a>
+      <a class="btn btn-ghost" href="https://maps.app.goo.gl/vAciWubGAVUQPumz9" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+        <span data-ar="الاتجاهات على الخريطة" data-en="Directions">الاتجاهات على الخريطة</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="creds-title">
+    <p class="pill" data-ar="المؤهلات العلمية" data-en="Academic credentials">المؤهلات العلمية</p>
+    <h2 id="creds-title" data-ar="التأهيل العلمي والزمالات" data-en="Degrees, fellowships and academic posts">التأهيل العلمي والزمالات</h2>
+    <ul class="creds">
+      <li class="cred">
+        <p class="kicker" data-ar="دكتوراة" data-en="Doctorate">دكتوراة</p>
+        <h3 data-ar="في توسيع الشرايين والأوردة مع تركيب الدعامات وإذابة الجلطات" data-en="in arterial and venous dilatation, stenting and thrombolysis">في توسيع الشرايين والأوردة مع تركيب الدعامات وإذابة الجلطات</h3>
+      </li>
+      <li class="cred">
+        <p class="kicker" data-ar="زميل" data-en="Fellow">زميل</p>
+        <h3 data-ar="جامعة بيروجيا" data-en="University of Perugia">جامعة بيروجيا</h3>
+        <p class="meta" data-ar="إيطاليا" data-en="Italy">إيطاليا</p>
+      </li>
+      <li class="cred">
+        <p class="kicker" data-ar="أستاذ م." data-en="Professorial appointment">أستاذ م.</p>
+        <h3 data-ar="بكلية الطب" data-en="Faculty of Medicine">بكلية الطب</h3>
+        <p class="meta" data-ar="مستشفيات جامعة أسيوط" data-en="Assiut University Hospitals">مستشفيات جامعة أسيوط</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section wrap" aria-labelledby="cond-title">
+    <p class="pill" data-ar="الحالات التي نعالجها" data-en="What we treat">الحالات التي نعالجها</p>
+    <h2 id="cond-title" data-ar="سبع حالات، وإرشادات لكل واحدة" data-en="Seven conditions, with guidance for each">سبع حالات، وإرشادات لكل واحدة</h2>
+    <p class="lede" data-ar="كل حالة معها ما تراقبه، وما تفعله في المنزل، ومتى تتوجه إلى الطوارئ." data-en="For each condition: what to watch for, what to do at home, and when to go to emergency.">كل حالة معها ما تراقبه، وما تفعله في المنزل، ومتى تتوجه إلى الطوارئ.</p>
+    <ul class="conditions">
+
+      <li class="cond">
+        <div class="head"><span class="n" aria-hidden="true">01</span><h3 data-ar="دوالي الساقين" data-en="Varicose veins">دوالي الساقين</h3></div>
+        <p class="desc" data-ar="أوردة متسعة وظاهرة في الساقين." data-en="Enlarged, visible veins in the legs.">أوردة متسعة وظاهرة في الساقين.</p>
+        <dl class="advice">
+          <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="تغير لون الجلد فوق الوريد، أو تصلب، أو سخونة، أو ألم مستمر." data-en="A change in the colour of the skin over the vein, hardening, warmth, or persistent pain.">تغير لون الجلد فوق الوريد، أو تصلب، أو سخونة، أو ألم مستمر.</dd></div>
+          <div><dt data-ar="في المنزل" data-en="At home">في المنزل</dt><dd data-ar="حافظ على الحركة والمشي، وارفع الساقين عند الجلوس أو النوم، وقلل الوقوف الطويل. استخدم الجوارب الضاغطة إذا وصفها لك الطبيب فقط." data-en="Keep moving and walking, raise your legs when you sit or sleep, and cut down long periods of standing. Use compression stockings only if your doctor prescribes them.">حافظ على الحركة والمشي، وارفع الساقين عند الجلوس أو النوم، وقلل الوقوف الطويل. استخدم الجوارب الضاغطة إذا وصفها لك الطبيب فقط.</dd></div>
+          <div class="urgent"><dt data-ar="توجه فوراً إلى الطوارئ إذا" data-en="Go to emergency now if">توجه فوراً إلى الطوارئ إذا</dt><dd data-ar="حدث نزيف من الوريد، أو ظهرت قرحة أو جرح مفتوح، أو تورم مفاجئ مع ألم وسخونة في الساق." data-en="the vein bleeds, an ulcer or open wound appears, or the leg swells suddenly with pain and warmth.">حدث نزيف من الوريد، أو ظهرت قرحة أو جرح مفتوح، أو تورم مفاجئ مع ألم وسخونة في الساق.</dd></div>
+        </dl>
+        <div class="videos">
+          <a class="video" href="https://www.youtube.com/watch?v=5O9Jg2tSyLM" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">2:44</span></a>
+          <a class="video" href="https://www.youtube.com/watch?v=LTi7Jq91kmM" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">4:56</span></a>
+          <a class="video" href="https://www.youtube.com/watch?v=hNUwbfnnFdw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">6:04</span></a>
+        </div>
+      </li>
+
+      <li class="cond">
+        <div class="head"><span class="n" aria-hidden="true">02</span><h3 data-ar="تجلط الأوردة العميقة" data-en="Deep vein thrombosis">تجلط الأوردة العميقة</h3></div>
+        <p class="desc" data-ar="جلطة داخل الأوردة العميقة، وغالبًا في الساق." data-en="A clot in a deep vein, usually in the leg.">جلطة داخل الأوردة العميقة، وغالبًا في الساق.</p>
+        <dl class="advice">
+          <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="تورماً في ساق واحدة، وألماً أو سخونة أو احمراراً في الساق." data-en="Swelling in one leg, with pain, warmth or redness in that leg.">تورماً في ساق واحدة، وألماً أو سخونة أو احمراراً في الساق.</dd></div>
+          <div><dt data-ar="في المنزل" data-en="At home">في المنزل</dt><dd data-ar="لا تضغط على الساق المصابة ولا تعمل مساجاً لها، واتبع الخطة العلاجية كما يحددها الطبيب. تحرك قدر ما يسمح به الطبيب، ولا تفوّت مواعيد المتابعة والتحاليل." data-en="Do not press on the affected leg or massage it, and follow the treatment plan your doctor sets. Move as much as your doctor allows, and keep every follow-up visit and blood test.">لا تضغط على الساق المصابة ولا تعمل مساجاً لها، واتبع الخطة العلاجية كما يحددها الطبيب. تحرك قدر ما يسمح به الطبيب، ولا تفوّت مواعيد المتابعة والتحاليل.</dd></div>
+          <div class="urgent"><dt data-ar="اذهب فوراً إلى الطوارئ إذا" data-en="Go to emergency now if">اذهب فوراً إلى الطوارئ إذا</dt><dd data-ar="شعرت بضيق نفس مفاجئ، أو ألم في الصدر، أو كحة مصحوبة بدم، أو إغماء." data-en="you develop sudden shortness of breath, chest pain, a cough with blood, or you faint.">شعرت بضيق نفس مفاجئ، أو ألم في الصدر، أو كحة مصحوبة بدم، أو إغماء.</dd></div>
+        </dl>
+        <div class="videos">
+          <a class="video" href="https://www.youtube.com/watch?v=1dlYA026cGo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">6:39</span></a>
+          <a class="video" href="https://www.youtube.com/watch?v=4BnVJEEOWBs" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">5:11</span></a>
+        </div>
+      </li>
+
+      <li class="cond">
+        <div class="head"><span class="n" aria-hidden="true">03</span><h3 data-ar="انسداد الشرايين الطرفية" data-en="Peripheral arterial disease">انسداد الشرايين الطرفية</h3></div>
+        <p class="desc" data-ar="ضيق أو انسداد في شرايين الساقين يقلل تدفق الدم." data-en="Narrowing or blockage in the leg arteries that reduces blood flow.">ضيق أو انسداد في شرايين الساقين يقلل تدفق الدم.</p>
+        <dl class="advice">
+          <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="ألماً في الساق أو الفخذ يظهر مع المشي ويتوقف مع الراحة، أو برودة القدم أو تغير لونها. وراقب جروحاً لا تلتئم، أو ألماً في القدم عند الراحة أو أثناء النوم." data-en="Pain in the calf or thigh that comes on with walking and eases with rest, or a foot that feels cold or changes colour. Also watch for wounds that will not heal, and pain in the foot at rest or at night.">ألماً في الساق أو الفخذ يظهر مع المشي ويتوقف مع الراحة، أو برودة القدم أو تغير لونها. وراقب جروحاً لا تلتئم، أو ألماً في القدم عند الراحة أو أثناء النوم.</dd></div>
+          <div><dt data-ar="في المنزل" data-en="At home">في المنزل</dt><dd data-ar="امشِ بانتظام قدر ما تستطيع، وتوقف عن التدخين، واعتنِ بالقدمين ولا تمشِ حافياً." data-en="Walk regularly within what you can manage, stop smoking, and take care of your feet. Do not walk barefoot.">امشِ بانتظام قدر ما تستطيع، وتوقف عن التدخين، واعتنِ بالقدمين ولا تمشِ حافياً.</dd></div>
+          <div class="urgent"><dt data-ar="توجه فوراً إلى الطوارئ إذا" data-en="Go to emergency now if">توجه فوراً إلى الطوارئ إذا</dt><dd data-ar="ظهر ألم شديد ومفاجئ في الساق أو القدم مع شحوب وبرودة وتنميل، أو ظهرت قرحة أو اسوداد." data-en="severe sudden pain strikes the leg or foot with pallor, coldness and numbness, or an ulcer or blackening of the skin appears.">ظهر ألم شديد ومفاجئ في الساق أو القدم مع شحوب وبرودة وتنميل، أو ظهرت قرحة أو اسوداد.</dd></div>
+        </dl>
+      </li>
+      <li class="cond">
+        <div class="head"><span class="n" aria-hidden="true">04</span><h3 data-ar="تضيق الشريان السباتي" data-en="Carotid artery stenosis">تضيق الشريان السباتي</h3></div>
+        <p class="desc" data-ar="تضيق الشريان السباتي في الرقبة." data-en="Narrowing of the carotid artery in the neck.">تضيق الشريان السباتي في الرقبة.</p>
+        <dl class="advice">
+          <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="ضعفاً أو تنميلاً مفاجئاً في جانب واحد من الجسم، أو صعوبة في الكلام، أو فقدان رؤية في عين واحدة، ولو لدقائق. هذه الأعراض قد تختفي وحدها، لكنها تحتاج تقييماً سريعاً." data-en="Sudden weakness or numbness on one side of the body, difficulty speaking, or loss of vision in one eye, even if it lasts only minutes. These symptoms can settle on their own, but they still need to be assessed quickly.">ضعفاً أو تنميلاً مفاجئاً في جانب واحد من الجسم، أو صعوبة في الكلام، أو فقدان رؤية في عين واحدة، ولو لدقائق. هذه الأعراض قد تختفي وحدها، لكنها تحتاج تقييماً سريعاً.</dd></div>
+          <div><dt data-ar="في المنزل" data-en="At home">في المنزل</dt><dd data-ar="تابع ضغط الدم والسكر حسب تعليمات الطبيب، ولا تغيّر أي علاج بنفسك." data-en="Keep blood pressure and blood sugar under control as your doctor instructs, and do not change any treatment yourself.">تابع ضغط الدم والسكر حسب تعليمات الطبيب، ولا تغيّر أي علاج بنفسك.</dd></div>
+          <div class="urgent"><dt data-ar="اذهب فوراً إلى الطوارئ إذا" data-en="Go to emergency now if">اذهب فوراً إلى الطوارئ إذا</dt><dd data-ar="حدث أي من هذه الأعراض، وسجّل وقت بدايتها." data-en="any of these symptoms occur. Note the time they started.">حدث أي من هذه الأعراض، وسجّل وقت بدايتها.</dd></div>
+        </dl>
+        <div class="videos">
+          <a class="video" href="https://www.youtube.com/watch?v=k3BK0RUggqA" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">3:53</span></a>
+          <a class="video" href="https://www.youtube.com/watch?v=yoNJ2QN5x38" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">4:38</span></a>
+        </div>
+      </li>
+
+      <li class="cond">
+        <div class="head"><span class="n" aria-hidden="true">05</span><h3 data-ar="تمدد الشريان الأورطي" data-en="Aortic aneurysm">تمدد الشريان الأورطي</h3></div>
+        <p class="desc" data-ar="اتساع غير طبيعي في الشريان الأورطي (الأبهر)." data-en="Abnormal widening of the aorta.">اتساع غير طبيعي في الشريان الأورطي (الأبهر).</p>
+        <dl class="advice">
+          <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="كثير من الحالات لا تسبب أعراضاً ويكتشفها الطبيب بالأشعة. راقب أي نبض واضح في البطن أو ألم مستمر في البطن أو الظهر." data-en="Many aneurysms cause no symptoms at all and are found on a scan. Watch for a noticeable pulsation in the abdomen, or persistent pain in the abdomen or back.">كثير من الحالات لا تسبب أعراضاً ويكتشفها الطبيب بالأشعة. راقب أي نبض واضح في البطن أو ألم مستمر في البطن أو الظهر.</dd></div>
+          <div><dt data-ar="في المنزل" data-en="At home">في المنزل</dt><dd data-ar="حافظ على ضغط الدم ضمن المعدل الذي يحدده الطبيب، وتوقف عن التدخين، وتجنب رفع الأثقال والدفع الشديد. لا تؤجل الأشعة والمتابعة التي يطلبها الطبيب." data-en="Keep blood pressure within the range your doctor sets, stop smoking, and avoid heavy lifting and straining. Do not put off the scans and follow-up your doctor asks for.">حافظ على ضغط الدم ضمن المعدل الذي يحدده الطبيب، وتوقف عن التدخين، وتجنب رفع الأثقال والدفع الشديد. لا تؤجل الأشعة والمتابعة التي يطلبها الطبيب.</dd></div>
+          <div class="urgent"><dt data-ar="اذهب فوراً إلى الطوارئ إذا" data-en="Go to emergency now if">اذهب فوراً إلى الطوارئ إذا</dt><dd data-ar="حدث ألم شديد ومفاجئ في البطن أو الظهر أو الخاصرة، أو إغماء أو هبوط." data-en="sudden severe pain strikes the abdomen, back or flank, or you faint or collapse.">حدث ألم شديد ومفاجئ في البطن أو الظهر أو الخاصرة، أو إغماء أو هبوط.</dd></div>
+        </dl>
+        <div class="videos">
+          <a class="video" href="https://www.youtube.com/watch?v=m6lrMcFKD0M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">5:17</span></a>
+          <a class="video" href="https://www.youtube.com/watch?v=mwB55GIF2hw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">2:38</span></a>
+        </div>
+      </li>
+
+      <li class="cond">
+        <div class="head"><span class="n" aria-hidden="true">06</span><h3 data-ar="منافذ الغسيل الكلوي" data-en="Dialysis access">منافذ الغسيل الكلوي</h3></div>
+        <p class="desc" data-ar="تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا)." data-en="Creating and monitoring arteriovenous fistulas for dialysis.">تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا).</p>
+        <dl class="advice">
+          <div><dt data-ar="راقب يومياً" data-en="Check daily">راقب يومياً</dt><dd data-ar="النبض أو الاهتزاز في المنفذ، وسلامة الجلد حوله، وأي تورم أو احمرار أو ألم في الذراع." data-en="The pulse or thrill in the access, the skin around it, and any swelling, redness or pain in the arm.">النبض أو الاهتزاز في المنفذ، وسلامة الجلد حوله، وأي تورم أو احمرار أو ألم في الذراع.</dd></div>
+          <div><dt data-ar="في المنزل" data-en="At home">في المنزل</dt><dd data-ar="تحسس المنفذ كل يوم، وحافظ على نظافته، ولا تقيس ضغط الدم على الذراع التي بها المنفذ ولا تسحب منها دماً. لا تحمل أوزاناً ثقيلة بالذراع، ولا تنم عليها، وأخبر فريق الغسيل بأي تغير." data-en="Feel the access every day, keep it clean, and never take a blood pressure reading or draw blood from that arm. Do not lift heavy weights with it or sleep on it, and tell your dialysis team about any change.">تحسس المنفذ كل يوم، وحافظ على نظافته، ولا تقيس ضغط الدم على الذراع التي بها المنفذ ولا تسحب منها دماً. لا تحمل أوزاناً ثقيلة بالذراع، ولا تنم عليها، وأخبر فريق الغسيل بأي تغير.</dd></div>
+          <div class="urgent"><dt data-ar="توجه فوراً إلى الطوارئ إذا" data-en="Go to emergency now if">توجه فوراً إلى الطوارئ إذا</dt><dd data-ar="اختفى النبض من المنفذ، أو لم يتوقف النزيف بالضغط المباشر، أو ظهر احمرار أو سخونة أو صديد، أو بردت اليد وازرقّت." data-en="the pulse in the access disappears, bleeding does not stop with direct pressure, redness, warmth or pus appears, or the hand turns cold and blue.">اختفى النبض من المنفذ، أو لم يتوقف النزيف بالضغط المباشر، أو ظهر احمرار أو سخونة أو صديد، أو بردت اليد وازرقّت.</dd></div>
+        </dl>
+      </li>
+
+      <li class="cond">
+        <div class="head"><span class="n" aria-hidden="true">07</span><h3 data-ar="القدم السكري" data-en="Diabetic foot">القدم السكري</h3></div>
+        <p class="desc" data-ar="تقييم التروية الدموية والتقرحات في القدم." data-en="Assessing the circulation and any ulcers in the foot.">تقييم التروية الدموية والتقرحات في القدم.</p>
+        <dl class="advice">
+          <div><dt data-ar="راقب قدميك كل يوم" data-en="Check your feet daily">راقب قدميك كل يوم</dt><dd data-ar="جروحاً أو فقاعات أو احمراراً أو تصلباً في الجلد أو تغيراً في اللون، وبين الأصابع." data-en="Cuts, blisters, redness, hardened skin or a change in colour, including between the toes.">جروحاً أو فقاعات أو احمراراً أو تصلباً في الجلد أو تغيراً في اللون، وبين الأصابع.</dd></div>
+          <div><dt data-ar="في المنزل" data-en="At home">في المنزل</dt><dd data-ar="افحص القدمين يومياً، واغسلهما وجففهما جيداً، ورطّب الجلد مع تجنب ما بين الأصابع. لا تمشِ حافياً، وارتدِ حذاءً مناسباً، ولا تعالج الكالو أو أظافر القدم بنفسك." data-en="Inspect your feet every day, wash and dry them well, and moisturise the skin while avoiding between the toes. Do not walk barefoot, wear shoes that fit properly, and do not treat corns or cut your own toenails.">افحص القدمين يومياً، واغسلهما وجففهما جيداً، ورطّب الجلد مع تجنب ما بين الأصابع. لا تمشِ حافياً، وارتدِ حذاءً مناسباً، ولا تعالج الكالو أو أظافر القدم بنفسك.</dd></div>
+          <div class="urgent"><dt data-ar="توجه فوراً إلى الطوارئ إذا" data-en="Go to emergency now if">توجه فوراً إلى الطوارئ إذا</dt><dd data-ar="ظهر جرح لا يلتئم، أو احمرار أو تورم أو سخونة، أو إفرازات، أو اسوداد، أو حمى." data-en="a wound appears that will not heal, or there is redness, swelling, warmth, discharge, blackening of the skin, or fever.">ظهر جرح لا يلتئم، أو احمرار أو تورم أو سخونة، أو إفرازات، أو اسوداد، أو حمى.</dd></div>
+        </dl>
+        <div class="videos">
+          <a class="video" href="https://www.youtube.com/watch?v=npMbY7CPsLw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">2:49</span></a>
+          <a class="video" href="https://www.youtube.com/watch?v=TVHingK-KpE" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg><span data-ar="شاهد الفيديو" data-en="Watch video">شاهد الفيديو</span> <span class="dur">2:33</span></a>
+        </div>
+      </li>
+
+    </ul>
+
+    <p class="note">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 7h2v2h-2V7zm0 4h2v6h-2v-6zm1-9a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/></svg>
+      <span data-ar="هذه الإرشادات للتوعية ولا تُغني عن تقييم الطبيب" data-en="This guidance is for awareness only and does not replace assessment by a doctor.">هذه الإرشادات للتوعية ولا تُغني عن تقييم الطبيب</span>
+    </p>
+  </section>
+  <section class="section wrap" aria-labelledby="clinic-title">
+    <p class="pill" data-ar="العيادة" data-en="The clinic">العيادة</p>
+    <h2 id="clinic-title" data-ar="مكان العيادة والمواعيد" data-en="Where we are, and when we see patients">مكان العيادة والمواعيد</h2>
+    <dl class="clinic">
+      <div>
+        <dt data-ar="العنوان" data-en="Address">العنوان</dt>
+        <dd data-ar="أسيوط - برج الشيماء، ميدان المحطة، الدور الأرضي، بجوار صيدلية الشيماء" data-en="Assiut, El Shemaa Tower, El Mahatta Square, ground floor, next to El Shemaa Pharmacy">أسيوط - برج الشيماء، ميدان المحطة، الدور الأرضي، بجوار صيدلية الشيماء</dd>
+      </div>
+      <div>
+        <dt data-ar="الهاتف" data-en="Phone">الهاتف</dt>
+        <dd><a href="tel:201066721298" dir="ltr">01066721298</a></dd>
+      </div>
+      <div>
+        <dt data-ar="واتساب" data-en="WhatsApp">واتساب</dt>
+        <dd><a href="https://wa.me/201035248555" target="_blank" rel="noopener noreferrer" dir="ltr">01035248555</a></dd>
+      </div>
+      <div>
+        <dt data-ar="مواعيد العمل" data-en="Hours">مواعيد العمل</dt>
+        <dd data-ar="السبت والأحد والاثنين، من 3:00 عصراً إلى 6:00 مساءً" data-en="Saturday, Sunday and Monday, 3:00 pm to 6:00 pm">السبت والأحد والاثنين، من 3:00 عصراً إلى 6:00 مساءً</dd>
+      </div>
+    </dl>
+    <div class="cta">
+      <a class="btn btn-call" href="tel:201066721298">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        <span data-ar="اتصل بالعيادة" data-en="Call the clinic">اتصل بالعيادة</span>
+      </a>
+      <a class="btn btn-ghost" href="https://maps.app.goo.gl/vAciWubGAVUQPumz9" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+        <span data-ar="الاتجاهات على الخريطة" data-en="Directions">الاتجاهات على الخريطة</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p data-ar="عيادة جراحة الأوعية الدموية في أسيوط" data-en="Vascular surgery clinic, Assiut">عيادة جراحة الأوعية الدموية في أسيوط</p>
+  <p data-ar="هذه الصفحة للتعريف بالعيادة، ولا تُغني عن استشارة الطبيب المختص." data-en="This page describes the clinic. It does not replace a consultation with your doctor.">هذه الصفحة للتعريف بالعيادة، ولا تُغني عن استشارة الطبيب المختص.</p>
+</footer>
+
+<div class="dock">
+  <div class="inner">
+    <a class="btn btn-call" href="tel:201066721298">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      <span data-ar="اتصل بالعيادة" data-en="Call">اتصل بالعيادة</span>
+    </a>
+    <a class="btn btn-wa" href="https://wa.me/201035248555" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.24 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01s-.43.06-.66.31c-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+      <span data-ar="احجز على واتساب" data-en="WhatsApp">احجز على واتساب</span>
+    </a>
+  </div>
+</div>
+
+<a class="bubble" href="https://wa.me/201035248555" target="_blank" rel="noopener noreferrer" aria-label="تواصل على واتساب" data-ar-aria="تواصل على واتساب" data-en-aria="Message us on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.24 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01s-.43.06-.66.31c-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+</a>
+
+<script>
+(function(){
+  var html=document.documentElement;
+  var titles={ar:"د/ أشرف محمد أبوبكر النجار | جراحة الأوعية الدموية بأسيوط",en:"Dr. Ashraf Mohamed Abobakr Elnaggar | Vascular Surgery, Assiut"};
+  var bAr=document.getElementById('btn-ar'), bEn=document.getElementById('btn-en');
+  function apply(lang){
+    var l=lang==='en'?'en':'ar';
+    html.setAttribute('lang',l);
+    html.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    document.title=titles[l];
+    var nodes=document.querySelectorAll('[data-ar]');
+    for(var i=0;i<nodes.length;i++){
+      var v=nodes[i].getAttribute('data-'+l);
+      if(v!==null){nodes[i].textContent=v;}
+    }
+    var labelled=document.querySelectorAll('[data-ar-aria]');
+    for(var j=0;j<labelled.length;j++){
+      var a=labelled[j].getAttribute('data-'+l+'-aria');
+      if(a){labelled[j].setAttribute('aria-label',a);}
+    }
+    bAr.setAttribute('aria-pressed',l==='ar'?'true':'false');
+    bEn.setAttribute('aria-pressed',l==='en'?'true':'false');
+    try{localStorage.setItem('clinic-lang',l);}catch(e){}
+  }
+  bAr.addEventListener('click',function(){apply('ar');});
+  bEn.addEventListener('click',function(){apply('en');});
+  var saved='ar';
+  try{saved=localStorage.getItem('clinic-lang')||'ar';}catch(e){}
+  if(saved==='en'){apply('en');}
+})();
+</script>
 </body>
 </html>
