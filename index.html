@@ -101,6 +101,12 @@ html[dir="ltr"] .advice dt{letter-spacing:.1em}
 /* ---------- condition illustration ---------- */
 .illus{margin:16px 0 0;padding:10px 10px 6px;background:var(--tint);border:1px solid var(--tint-line);border-radius:14px}
 .illus svg,.illus img.ill{display:block;width:auto;max-width:100%;max-height:360px;height:auto;margin-inline:auto;border-radius:10px}
+.illus .illwrap{position:relative;display:block;width:fit-content;max-width:100%;margin-inline:auto}
+.illus .illwrap img.ill{margin-inline:0}
+.illus svg.arrow{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border-radius:0;pointer-events:none;overflow:visible}
+.illus .pairgrid{display:grid;grid-template-columns:1fr;gap:10px}
+.illus .pairgrid .panel{min-width:0}
+@media (min-width:600px){.illus .pairgrid{grid-template-columns:1fr 1fr;gap:12px}}
 .illus img.ill{width:auto}
 .illus figcaption{margin:6px 2px 0;font-size:12.5px;line-height:1.65;color:var(--muted)}
 
@@ -203,9 +209,9 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">01</span><h3 data-ar="دوالي الساقين" data-en="Varicose veins">دوالي الساقين</h3></div>
         <p class="desc" data-ar="أوردة متسعة وظاهرة في الساقين." data-en="Enlarged, visible veins in the legs.">أوردة متسعة وظاهرة في الساقين.</p>
         <figure class="illus">
-          <img class="ill" src="illus-01-varicose.webp" width="720" height="400" alt="رسم توضيحي: مقطع طولي في طبقات الساق — وريد سطحي متسع تحت الجلد، وصمام لم يعد يُغلق فيرتد الدم."
+          <span class="illwrap"><img class="ill" src="illus-01-varicose.webp" width="720" height="400" alt="رسم توضيحي: مقطع طولي في طبقات الساق — وريد سطحي متسع تحت الجلد، وصمام لم يعد يُغلق فيرتد الدم."
                data-ar-aria="رسم توضيحي: مقطع طولي في طبقات الساق — وريد سطحي متسع تحت الجلد، وصمام لم يعد يُغلق فيرتد الدم." data-en-aria="Illustration: long section through the layers of the leg - a dilated superficial vein under the skin, and a valve that no longer closes, so blood flows back."
-               loading="lazy" decoding="async">
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 720 400" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"><path d="M348.0 78.0L348.0 125.3"/><path d="M348.0 162.0L325.7 125.3L370.3 125.3Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round"><path d="M348.0 78.0L348.0 125.3"/><path d="M348.0 162.0L325.7 125.3L370.3 125.3Z"/></g></svg></span>
 
           <figcaption data-ar="رسم توضيحي: مقطع في طبقات الجلد بالساق — وريد سطحي متسع، وصمام لم يعد يُغلق فيرتد الدم." data-en="Illustration: section through the layers of skin in the leg - a dilated superficial vein, and a valve that no longer closes, so blood flows back.">رسم توضيحي: مقطع في طبقات الجلد بالساق — وريد سطحي متسع، وصمام لم يعد يُغلق فيرتد الدم.</figcaption>
         </figure>
@@ -224,11 +230,20 @@ footer p{margin:0 0 4px}
       <li class="cond">
         <div class="head"><span class="n" aria-hidden="true">02</span><h3 data-ar="تجلط الأوردة العميقة" data-en="Deep vein thrombosis">تجلط الأوردة العميقة</h3></div>
         <p class="desc" data-ar="جلطة داخل الأوردة العميقة، وغالبًا في الساق." data-en="A clot in a deep vein, usually in the leg.">جلطة داخل الأوردة العميقة، وغالبًا في الساق.</p>
-        <figure class="illus">
-          <img class="ill" src="illus-02-dvt.webp" width="720" height="532" alt="رسم توضيحي: مقطع عرضي في الساق — جلطة تسد معظم وريد عميق بجوار عظم الساق."
-               data-ar-aria="رسم توضيحي: مقطع عرضي في الساق — جلطة تسد معظم وريد عميق بجوار عظم الساق." data-en-aria="Illustration: cross-section of the calf - a clot filling most of a deep vein beside the shin bone."
-               loading="lazy" decoding="async">
-          <figcaption data-ar="رسم توضيحي: مقطع عرضي في الساق — جلطة داخل وريد عميق بجوار عظم الساق، تسد معظم تجويفه." data-en="Illustration: cross-section of the calf - a clot inside a deep vein beside the shin bone.">رسم توضيحي: مقطع عرضي في الساق — جلطة داخل وريد عميق بجوار عظم الساق، تسد معظم تجويفه.</figcaption>
+        <figure class="illus pair">
+          <div class="pairgrid">
+          <div class="panel">
+          <span class="illwrap"><span class="illwrap"><img class="ill" src="illus-02a-dvt-axial.webp" width="720" height="641" alt="رسم توضيحي: مقطع عرضي في الساق — جلطة تملأ وريدًا عميقًا بجوار الشريان."
+               data-ar-aria="رسم توضيحي: مقطع عرضي في الساق — جلطة تملأ وريدًا عميقًا بجوار الشريان." data-en-aria="Illustration: cross-section of the calf - a clot filling a deep vein beside the artery."
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 720 641" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"><path d="M340.0 155.0L323.3 226.3"/><path d="M315.0 262.0L301.7 221.2L345.0 231.4Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round"><path d="M340.0 155.0L323.3 226.3"/><path d="M315.0 262.0L301.7 221.2L345.0 231.4Z"/></g></svg></span><svg class="arrow" viewBox="0 0 720 641" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"><path d="M340.0 155.0L319.7 215.3"/><path d="M308.0 250.0L298.6 208.2L340.8 222.4Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round"><path d="M340.0 155.0L319.7 215.3"/><path d="M308.0 250.0L298.6 208.2L340.8 222.4Z"/></g></svg></span>
+          </div>
+          <div class="panel">
+          <span class="illwrap"><span class="illwrap"><img class="ill" src="illus-02b-pe.webp" width="720" height="641" alt="رسم توضيحي: الرئتان — جلطة انتقلت من الوريد وسدت فرعًا من الشريان الرئوي."
+               data-ar-aria="رسم توضيحي: الرئتان — جلطة انتقلت من الوريد وسدت فرعًا من الشريان الرئوي." data-en-aria="Illustration: the lungs - a clot that travelled from the vein and blocked a branch of the pulmonary artery."
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 720 641" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"><path d="M95.0 128.0L162.0 211.4"/><path d="M185.0 240.0L144.7 225.4L179.4 197.5Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round"><path d="M95.0 128.0L162.0 211.4"/><path d="M185.0 240.0L144.7 225.4L179.4 197.5Z"/></g></svg></span><svg class="arrow" viewBox="0 0 720 641" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"><path d="M95.0 128.0L155.1 203.4"/><path d="M178.0 232.0L137.7 217.2L172.5 189.5Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round"><path d="M95.0 128.0L155.1 203.4"/><path d="M178.0 232.0L137.7 217.2L172.5 189.5Z"/></g></svg></span>
+          </div>
+          </div>
+          <figcaption data-ar="رسم توضيحي: مقطع عرضي في الساق — جلطة تسد وريدًا عميقًا، والرئة — جلطة انتقلت من الوريد إلى الشريان الرئوي." data-en="Illustration: cross-section of the calf - a clot blocking a deep vein; and the lungs - a clot that travelled from the vein into a pulmonary artery.">رسم توضيحي: مقطع عرضي في الساق — جلطة تسد وريدًا عميقًا، والرئة — جلطة انتقلت من الوريد إلى الشريان الرئوي.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="تورماً في ساق واحدة، وألماً أو سخونة أو احمراراً في الساق." data-en="Swelling in one leg, with pain, warmth or redness in that leg.">تورماً في ساق واحدة، وألماً أو سخونة أو احمراراً في الساق.</dd></div>
@@ -245,9 +260,9 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">03</span><h3 data-ar="انسداد الشرايين الطرفية" data-en="Peripheral arterial disease">انسداد الشرايين الطرفية</h3></div>
         <p class="desc" data-ar="ضيق أو انسداد في شرايين الساقين يقلل تدفق الدم." data-en="Narrowing or blockage in the leg arteries that reduces blood flow.">ضيق أو انسداد في شرايين الساقين يقلل تدفق الدم.</p>
         <figure class="illus">
-          <img class="ill" src="illus-03-pad.webp" width="720" height="224" alt="رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم."
+          <span class="illwrap"><img class="ill" src="illus-03-pad.webp" width="720" height="224" alt="رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم."
                data-ar-aria="رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم." data-en-aria="Illustration: long section of a leg artery - plaque on the wall narrows the lumen and reduces blood flow."
-               loading="lazy" decoding="async">
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 720 224" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"><path d="M340.0 18.0L340.0 57.3"/><path d="M340.0 94.0L317.7 57.3L362.3 57.3Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round"><path d="M340.0 18.0L340.0 57.3"/><path d="M340.0 94.0L317.7 57.3L362.3 57.3Z"/></g></svg></span>
           <figcaption data-ar="رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم." data-en="Illustration: long section of a leg artery - plaque on the wall narrows the lumen and reduces blood flow.">رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم.</figcaption>
         </figure>
         <dl class="advice">
@@ -260,9 +275,9 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">04</span><h3 data-ar="تضيق الشريان السباتي" data-en="Carotid artery stenosis">تضيق الشريان السباتي</h3></div>
         <p class="desc" data-ar="تضيق الشريان السباتي في الرقبة." data-en="Narrowing of the carotid artery in the neck.">تضيق الشريان السباتي في الرقبة.</p>
         <figure class="illus">
-          <img class="ill" src="illus-04-carotid.webp" width="368" height="720" alt="رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ."
+          <span class="illwrap"><img class="ill" src="illus-04-carotid.webp" width="368" height="720" alt="رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ."
                data-ar-aria="رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ." data-en-aria="Illustration: the carotid artery in the neck - plaque at the origin of the internal branch that leads to the brain."
-               loading="lazy" decoding="async">
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 368 720" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="15.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16.0 300.0L88.0 300.0"/><path d="M116.0 300.0L88.0 317.0L88.0 283.0Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16.0 300.0L88.0 300.0"/><path d="M116.0 300.0L88.0 317.0L88.0 283.0Z"/></g></svg></span>
           <figcaption data-ar="رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ." data-en="Illustration: the carotid artery in the neck - plaque at the origin of the internal branch that leads to the brain.">رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ.</figcaption>
         </figure>
         <dl class="advice">
@@ -280,9 +295,9 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">05</span><h3 data-ar="تمدد الشريان الأورطي" data-en="Aortic aneurysm">تمدد الشريان الأورطي</h3></div>
         <p class="desc" data-ar="اتساع غير طبيعي في الشريان الأورطي (الأبهر)." data-en="Abnormal widening of the aorta.">اتساع غير طبيعي في الشريان الأورطي (الأبهر).</p>
         <figure class="illus">
-          <img class="ill" src="illus-05-aortic.webp" width="477" height="720" alt="رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين."
+          <span class="illwrap"><img class="ill" src="illus-05-aortic.webp" width="477" height="720" alt="رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين."
                data-ar-aria="رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين." data-en-aria="Illustration: the abdominal aorta - a widening in the segment below the kidneys."
-               loading="lazy" decoding="async">
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 477 720" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="15.7" stroke-linecap="round" stroke-linejoin="round"><path d="M38.0 318.0L120.0 318.0"/><path d="M148.0 318.0L120.0 335.0L120.0 301.0Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><path d="M38.0 318.0L120.0 318.0"/><path d="M148.0 318.0L120.0 335.0L120.0 301.0Z"/></g></svg></span>
           <figcaption data-ar="رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين." data-en="Illustration: the abdominal aorta - a widening in the segment below the kidneys.">رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين.</figcaption>
         </figure>
         <dl class="advice">
@@ -298,12 +313,21 @@ footer p{margin:0 0 4px}
 
       <li class="cond">
         <div class="head"><span class="n" aria-hidden="true">06</span><h3 data-ar="منافذ الغسيل الكلوي" data-en="Dialysis access">منافذ الغسيل الكلوي</h3></div>
-        <p class="desc" data-ar="تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا)." data-en="Creating and monitoring arteriovenous fistulas for dialysis.">تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا).</p>
-        <figure class="illus">
-          <img class="ill" src="illus-06-dialysis.webp" width="720" height="245" alt="رسم توضيحي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها."
-               data-ar-aria="رسم توضيحي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها." data-en-aria="Illustration: dialysis access in the forearm - a join between artery and vein at the wrist, and the vein widening beyond it."
-               loading="lazy" decoding="async">
-          <figcaption data-ar="رسم توضيحي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها." data-en="Illustration: dialysis access in the forearm - a join between artery and vein at the wrist, and the vein widening beyond it.">رسم توضيحي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها.</figcaption>
+        <p class="desc" data-ar="تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا أو الطعم الصناعي)." data-en="Creating and monitoring arteriovenous access for dialysis (fistula or synthetic graft).">تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا).</p>
+        <figure class="illus pair">
+          <div class="pairgrid">
+          <div class="panel">
+          <span class="illwrap"><span class="illwrap"><img class="ill" src="illus-06a-fistula.webp" width="900" height="391" alt="رسم توضيحي: فيستولا شريانية وريدية في الساعد — وصلة بين الشريان الكعبري والوريد عند الرسغ، والوريد متسع شريانيًا حتى المرفق."
+               data-ar-aria="رسم توضيحي: فيستولا شريانية وريدية في الساعد — وصلة بين الشريان الكعبري والوريد عند الرسغ، والوريد متسع شريانيًا حتى المرفق." data-en-aria="Illustration: an arteriovenous fistula in the forearm - a join between the radial artery and the cephalic vein at the wrist, with the vein enlarged and arterialised up the forearm."
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 900 391" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="25.7" stroke-linecap="round" stroke-linejoin="round"><path d="M700.0 375.0L664.4 347.8"/><path d="M628.0 320.0L681.3 325.7L647.5 369.9Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round"><path d="M700.0 375.0L664.4 347.8"/><path d="M628.0 320.0L681.3 325.7L647.5 369.9Z"/></g></svg></span><svg class="arrow" viewBox="0 0 900 391" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="25.7" stroke-linecap="round" stroke-linejoin="round"><path d="M700.0 375.0L664.4 347.8"/><path d="M628.0 320.0L681.3 325.7L647.5 369.9Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round"><path d="M700.0 375.0L664.4 347.8"/><path d="M628.0 320.0L681.3 325.7L647.5 369.9Z"/></g></svg></span>
+          </div>
+          <div class="panel">
+          <span class="illwrap"><span class="illwrap"><img class="ill" src="illus-06b-graft.webp" width="900" height="391" alt="رسم توضيحي: طعم صناعي على شكل حلقة في الساعد — طرفاه موصولان بالشريان والوريد، والوريد متسع بعده."
+               data-ar-aria="رسم توضيحي: طعم صناعي على شكل حلقة في الساعد — طرفاه موصولان بالشريان والوريد، والوريد متسع بعده." data-en-aria="Illustration: a synthetic loop graft in the forearm - its two ends joined to the artery and to the vein, with the vein enlarged beyond it."
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 900 391" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="25.7" stroke-linecap="round" stroke-linejoin="round"><path d="M140.0 335.0L171.0 238.6"/><path d="M185.0 195.0L197.5 247.1L144.5 230.1Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round"><path d="M140.0 335.0L171.0 238.6"/><path d="M185.0 195.0L197.5 247.1L144.5 230.1Z"/></g></svg></span><svg class="arrow" viewBox="0 0 900 391" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="25.7" stroke-linecap="round" stroke-linejoin="round"><path d="M140.0 335.0L171.0 238.6"/><path d="M185.0 195.0L197.5 247.1L144.5 230.1Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round"><path d="M140.0 335.0L171.0 238.6"/><path d="M185.0 195.0L197.5 247.1L144.5 230.1Z"/></g></svg></span>
+          </div>
+          </div>
+          <figcaption data-ar="رسم توضيحي: منفذا الغسيل في الساعد — فيستولا بين الشريان الكعبري والوريد عند الرسغ، وطعم صناعي على شكل حلقة يصل الشريان بالوريد، والوريد متسع بعد كل منهما." data-en="Illustration: the two kinds of dialysis access in the forearm - a fistula joining the radial artery to the vein at the wrist, and a synthetic loop graft joining artery to vein, with the vein enlarged beyond each.">رسم توضيحي: منفذا الغسيل في الساعد — فيستولا بين الشريان الكعبري والوريد عند الرسغ، وطعم صناعي على شكل حلقة يصل الشريان بالوريد، والوريد متسع بعد كل منهما.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب يومياً" data-en="Check daily">راقب يومياً</dt><dd data-ar="النبض أو الاهتزاز في المنفذ، وسلامة الجلد حوله، وأي تورم أو احمرار أو ألم في الذراع." data-en="The pulse or thrill in the access, the skin around it, and any swelling, redness or pain in the arm.">النبض أو الاهتزاز في المنفذ، وسلامة الجلد حوله، وأي تورم أو احمرار أو ألم في الذراع.</dd></div>
@@ -316,9 +340,9 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">07</span><h3 data-ar="القدم السكري" data-en="Diabetic foot">القدم السكري</h3></div>
         <p class="desc" data-ar="تقييم التروية الدموية والتقرحات في القدم." data-en="Assessing the circulation and any ulcers in the foot.">تقييم التروية الدموية والتقرحات في القدم.</p>
         <figure class="illus">
-          <img class="ill" src="illus-07-foot.webp" width="720" height="429" alt="رسم توضيحي: أسفل القدم — قرحة في الجلد أسفل مشط القدم، مع ضيق في الشريان المغذي."
+          <span class="illwrap"><img class="ill" src="illus-07-foot.webp" width="720" height="429" alt="رسم توضيحي: أسفل القدم — قرحة في الجلد أسفل مشط القدم، مع ضيق في الشريان المغذي."
                data-ar-aria="رسم توضيحي: أسفل القدم — قرحة في الجلد أسفل مشط القدم، مع ضيق في الشريان المغذي." data-en-aria="Illustration: the sole of the foot - an ulcer in the skin under the ball of the foot, with narrowing in the artery that feeds it."
-               loading="lazy" decoding="async">
+               loading="lazy" decoding="async"><svg class="arrow" viewBox="0 0 720 429" aria-hidden="true" focusable="false" preserveAspectRatio="none"><g fill="#fff" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"><path d="M196.0 58.0L196.0 135.3"/><path d="M196.0 172.0L173.7 135.3L218.3 135.3Z"/></g><g fill="#0a3a38" stroke="#0a3a38" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round"><path d="M196.0 58.0L196.0 135.3"/><path d="M196.0 172.0L173.7 135.3L218.3 135.3Z"/></g></svg></span>
           <figcaption data-ar="رسم توضيحي: أسفل القدم — قرحة في الجلد أسفل مشط القدم، مع ضيق في الشريان المغذي." data-en="Illustration: the sole of the foot - an ulcer in the skin under the ball of the foot, with narrowing in the artery that feeds it.">رسم توضيحي: أسفل القدم — قرحة في الجلد أسفل مشط القدم، مع ضيق في الشريان المغذي.</figcaption>
         </figure>
         <dl class="advice">
