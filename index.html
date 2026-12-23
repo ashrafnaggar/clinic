@@ -100,7 +100,8 @@ html[dir="ltr"] .advice dt{letter-spacing:.1em}
 
 /* ---------- condition illustration ---------- */
 .illus{margin:16px 0 0;padding:10px 10px 6px;background:var(--tint);border:1px solid var(--tint-line);border-radius:14px}
-.illus svg{display:block;width:100%;max-width:360px;height:auto;margin-inline:auto}
+.illus svg,.illus img.ill{display:block;width:auto;max-width:100%;max-height:360px;height:auto;margin-inline:auto;border-radius:10px}
+.illus img.ill{width:auto}
 .illus figcaption{margin:6px 2px 0;font-size:12.5px;line-height:1.65;color:var(--muted)}
 
 /* ---------- clinic ---------- */
@@ -202,52 +203,11 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">01</span><h3 data-ar="دوالي الساقين" data-en="Varicose veins">دوالي الساقين</h3></div>
         <p class="desc" data-ar="أوردة متسعة وظاهرة في الساقين." data-en="Enlarged, visible veins in the legs.">أوردة متسعة وظاهرة في الساقين.</p>
         <figure class="illus">
-          <svg viewBox="0 0 320 200" role="img" focusable="false" data-ar-aria="x" data-en-aria="x">
-  <defs><clipPath id="skin1"><rect x="76" y="24" width="232" height="160" rx="10"/></clipPath></defs>
-  <rect x="76" y="24" width="232" height="160" rx="10" fill="#ffffff" stroke="#b9cfce" stroke-width="2.5"/>
-  <g clip-path="url(#skin1)">
-    <rect x="76" y="24" width="232" height="18" fill="#e7f1f0"/>
-    <rect x="76" y="42" width="232" height="52" fill="#ffffff"/>
-    <rect x="76" y="94" width="232" height="52" fill="#f6fbfa"/>
-    <rect x="76" y="146" width="232" height="38" fill="#eef5f4"/>
-    <path d="M76 42 H308 M76 94 H308" stroke="#cfdedd" stroke-width="1.5"/>
-    <path d="M76 146 H308" stroke="#cfdedd" stroke-width="2"/>
-    <g stroke="#dfeae9" stroke-width="1.2" fill="none">
-      <path d="M96 42 C97 52 96 58 93 63"/><circle cx="92" cy="64.5" r="2.2" fill="#e8f0ef" stroke="none"/>
-      <path d="M126 42 C127 54 126 60 123 65"/>
-      
-    </g>
-    <g fill="#e8f0ef">
-      <circle cx="108" cy="74" r="1.6"/><circle cx="136" cy="58" r="1.6"/><circle cx="170" cy="78" r="1.6"/>
-      <circle cx="196" cy="60" r="1.6"/><circle cx="222" cy="76" r="1.6"/><circle cx="250" cy="60" r="1.6"/>
-      <circle cx="276" cy="78" r="1.6"/><circle cx="292" cy="56" r="1.6"/>
-    </g>
-    <g fill="#eef6f5" stroke="#dfeae9" stroke-width="1.2">
-      <ellipse cx="150" cy="103" rx="10" ry="6"/>
-    </g>
-    <g stroke="#dfeceb" stroke-width="1.6" fill="none">
-      <path d="M84 158 C120 154 160 162 200 158"/>
-      <path d="M84 169 C130 165 176 173 220 169"/>
-      <path d="M120 179 C170 175 220 181 268 177"/>
-    </g>
-    <path d="M76 108 L160 108 C182 108 194 105 210 100 C232 93 252 91 272 94 C288 96 300 100 308 103 L308 137 C300 138 288 139 272 138 C252 136 232 137 210 138 C194 139 182 138 160 138 L76 138 Z"
-          fill="#dbe9e8" stroke="#0d5c63" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M84 109 C100 115 114 121 126 127" fill="none" stroke="#0d5c63" stroke-width="4" stroke-linecap="butt"/>
-    <path d="M106 138 C114 134 121 130 126 127" fill="none" stroke="#0d5c63" stroke-width="4" stroke-linecap="butt"/>
-    <path d="M198 117 L138 125" fill="none" stroke="#a92a1f" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4.5"/>
-    <path d="M145 121.2 L136.5 125 L145 127.8" fill="none" stroke="#a92a1f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <rect x="76" y="24" width="232" height="160" rx="10" fill="none" stroke="#b9cfce" stroke-width="2.5"/>
-  <g font-size="9.5" fill="#6f8f90" text-anchor="middle" style="font-family:inherit"><text x="102" y="105" data-ar="الصمام" data-en="Valve">الصمام</text></g>
-  <g font-size="10" fill="#6f8f90" text-anchor="middle" style="font-family:inherit">
-    <text x="40" y="36" data-ar="البشرة" data-en="Epidermis">البشرة</text>
-    <text x="40" y="71" data-ar="الأدمة" data-en="Dermis">الأدمة</text>
-    <text x="40" y="124" data-ar="الدهون" data-en="Fat">الدهون</text>
-    <text x="40" y="170" data-ar="العضلة" data-en="Muscle">العضلة</text>
-  </g>
-</svg>
+          <img class="ill" src="illus-01-varicose.webp" width="720" height="399" alt="رسم توضيحي: مقطع طولي في طبقات الساق — وريد سطحي متسع تحت الجلد، وصمام لم يعد يُغلق فيرتد الدم."
+               data-ar-aria="رسم توضيحي: مقطع طولي في طبقات الساق — وريد سطحي متسع تحت الجلد، وصمام لم يعد يُغلق فيرتد الدم." data-en-aria="Illustration: long section through the layers of the leg - a dilated superficial vein under the skin, and a valve that no longer closes, so blood flows back."
+               loading="lazy" decoding="async">
 
-          <figcaption data-ar="رسم تخطيطي: مقطع في طبقات الجلد بالساق — وريد سطحي متسع، وصمام لم يعد يُغلق فيرتد الدم." data-en="Diagram: section through the layers of skin in the leg - a dilated superficial vein, and a valve that no longer closes, so blood flows back.">رسم تخطيطي: مقطع في طبقات الجلد بالساق — وريد سطحي متسع، وصمام لم يعد يُغلق فيرتد الدم.</figcaption>
+          <figcaption data-ar="رسم توضيحي: مقطع في طبقات الجلد بالساق — وريد سطحي متسع، وصمام لم يعد يُغلق فيرتد الدم." data-en="Illustration: section through the layers of skin in the leg - a dilated superficial vein, and a valve that no longer closes, so blood flows back.">رسم توضيحي: مقطع في طبقات الجلد بالساق — وريد سطحي متسع، وصمام لم يعد يُغلق فيرتد الدم.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="تغير لون الجلد فوق الوريد، أو تصلب، أو سخونة، أو ألم مستمر." data-en="A change in the colour of the skin over the vein, hardening, warmth, or persistent pain.">تغير لون الجلد فوق الوريد، أو تصلب، أو سخونة، أو ألم مستمر.</dd></div>
@@ -265,30 +225,10 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">02</span><h3 data-ar="تجلط الأوردة العميقة" data-en="Deep vein thrombosis">تجلط الأوردة العميقة</h3></div>
         <p class="desc" data-ar="جلطة داخل الأوردة العميقة، وغالبًا في الساق." data-en="A clot in a deep vein, usually in the leg.">جلطة داخل الأوردة العميقة، وغالبًا في الساق.</p>
         <figure class="illus">
-          <svg viewBox="0 0 320 200" role="img" focusable="false" data-ar-aria="رسم تخطيطي: مقطع عرضي في الساق — جلطة تسد وريداً عميقاً بجوار عظم الساق." data-en-aria="Diagram: cross-section of the calf - a clot blocking a deep vein beside the shin bone.">
-  <ellipse cx="160" cy="100" rx="104" ry="90" fill="#ffffff" stroke="#b9cfce" stroke-width="2.5"/>
-  <ellipse cx="160" cy="100" rx="96" ry="82" fill="#f6fbfa" stroke="#dfeae9" stroke-width="1.5"/>
-  <ellipse cx="160" cy="100" rx="85" ry="71" fill="#eef5f4" stroke="#dfeae9" stroke-width="1.5"/>
-  <g stroke="#dfeceb" stroke-width="2" fill="none" stroke-linecap="round">
-    <path d="M104 126 C118 120 132 119 146 123"/>
-    <path d="M112 92 C126 86 140 87 152 92"/>
-    <path d="M104 168 C118 162 130 161 142 165"/>
-    <path d="M196 176 C208 170 220 169 230 173"/>
-    <path d="M212 84 C226 79 240 80 252 86"/>
-  </g>
-  <path d="M106 44 C124 38 142 46 146 63 C150 82 140 98 122 100 C104 102 92 88 92 68 C92 54 97 47 106 44 Z" fill="#f8f5ee" stroke="#c9c0ad" stroke-width="2.5"/>
-  <path d="M107 53 C119 49 131 55 133 67 C136 80 129 91 118 92 C107 93 101 82 101 69 C101 60 102 55 107 53 Z" fill="#fdfcf8"/>
-  <circle cx="86" cy="140" r="9" fill="#f8f5ee" stroke="#c9c0ad" stroke-width="2.5"/>
-  <circle cx="86" cy="140" r="3.5" fill="#fdfcf8"/>
-  <circle cx="228" cy="98" r="8" fill="#ffffff" stroke="#0d5c63" stroke-width="2.5"/>
-  <circle cx="150" cy="152" r="8" fill="#ffffff" stroke="#b4513f" stroke-width="2.5"/>
-  <path d="M158 122 C176 114 200 116 214 130 C224 141 220 156 204 161 C186 167 164 160 155 146 C149 137 150 128 158 122 Z" fill="#f7fbfa" stroke="#0d5c63" stroke-width="2.5"/>
-  <path d="M164 124 C179 118 198 120 209 131 C217 140 213 152 200 156 C186 160 168 154 161 143 C156 136 158 129 164 124 Z" fill="#a9584a" stroke="#8a463b" stroke-width="1.5"/>
-  <path d="M167 122 C179 117 195 118 206 127 C194 122 179 121 167 122 Z" fill="#f7fbfa"/>
-  <text x="246" y="176" font-size="10" fill="#8a463b" text-anchor="middle" style="font-family:inherit" data-ar="جلطة" data-en="Clot">جلطة</text>
-  <path d="M236 170 L212 156" stroke="#b08a80" stroke-width="1.2" stroke-linecap="round" fill="none"/>
-</svg>
-          <figcaption data-ar="رسم تخطيطي: مقطع عرضي في الساق — جلطة داخل وريد عميق بجوار عظم الساق، تسد معظم تجويفه." data-en="Diagram: cross-section of the calf - a clot inside a deep vein beside the shin bone.">رسم تخطيطي: مقطع عرضي في الساق — جلطة داخل وريد عميق بجوار عظم الساق، تسد معظم تجويفه.</figcaption>
+          <img class="ill" src="illus-02-dvt.webp" width="720" height="532" alt="رسم توضيحي: مقطع عرضي في الساق — جلطة تسد معظم وريد عميق بجوار عظم الساق."
+               data-ar-aria="رسم توضيحي: مقطع عرضي في الساق — جلطة تسد معظم وريد عميق بجوار عظم الساق." data-en-aria="Illustration: cross-section of the calf - a clot filling most of a deep vein beside the shin bone."
+               loading="lazy" decoding="async">
+          <figcaption data-ar="رسم توضيحي: مقطع عرضي في الساق — جلطة داخل وريد عميق بجوار عظم الساق، تسد معظم تجويفه." data-en="Illustration: cross-section of the calf - a clot inside a deep vein beside the shin bone.">رسم توضيحي: مقطع عرضي في الساق — جلطة داخل وريد عميق بجوار عظم الساق، تسد معظم تجويفه.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="تورماً في ساق واحدة، وألماً أو سخونة أو احمراراً في الساق." data-en="Swelling in one leg, with pain, warmth or redness in that leg.">تورماً في ساق واحدة، وألماً أو سخونة أو احمراراً في الساق.</dd></div>
@@ -305,19 +245,10 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">03</span><h3 data-ar="انسداد الشرايين الطرفية" data-en="Peripheral arterial disease">انسداد الشرايين الطرفية</h3></div>
         <p class="desc" data-ar="ضيق أو انسداد في شرايين الساقين يقلل تدفق الدم." data-en="Narrowing or blockage in the leg arteries that reduces blood flow.">ضيق أو انسداد في شرايين الساقين يقلل تدفق الدم.</p>
         <figure class="illus">
-          <svg viewBox="0 0 320 200" role="img" focusable="false" data-ar-aria="رسم تخطيطي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم." data-en-aria="Diagram: long section of a leg artery - plaque on the wall narrows the lumen and reduces blood flow.">
-  <rect x="24" y="70" width="272" height="60" rx="6" fill="#ffffff" stroke="#b9cfce" stroke-width="2.5"/>
-  <path d="M24 80 L296 80 L296 120 L24 120 Z" fill="#f7e6e2"/>
-  <path d="M24 70 L296 70 L296 80 L24 80 Z" fill="#b4513f"/>
-  <path d="M24 120 L296 120 L296 130 L24 130 Z" fill="#b4513f"/>
-  <path d="M114 80 C128 81 136 86 143 94 C148 99 152 100 157 96 C166 88 178 83 196 81 L196 80 Z" fill="#dcbe7e" stroke="#c9a862" stroke-width="1.5"/>
-  <path d="M152 120 C162 119 170 116 176 112 C181 114 188 117 198 119 L198 120 Z" fill="#dcbe7e" stroke="#c9a862" stroke-width="1.5"/>
-  <path d="M44 100 L58 100 M54 95 L59 100 L54 105" fill="none" stroke="#0d5c63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M70 100 L84 100 M80 95 L85 100 L80 105" fill="none" stroke="#0d5c63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M96 100 L110 100 M106 95 L111 100 L106 105" fill="none" stroke="#0d5c63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M238 100 L252 100 M248 96 L253 100 L248 104" fill="none" stroke="#0d5c63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-          <figcaption data-ar="رسم تخطيطي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم." data-en="Diagram: long section of a leg artery - plaque on the wall narrows the lumen and reduces blood flow.">رسم تخطيطي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم.</figcaption>
+          <img class="ill" src="illus-03-pad.webp" width="720" height="223" alt="رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم."
+               data-ar-aria="رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم." data-en-aria="Illustration: long section of a leg artery - plaque on the wall narrows the lumen and reduces blood flow."
+               loading="lazy" decoding="async">
+          <figcaption data-ar="رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم." data-en="Illustration: long section of a leg artery - plaque on the wall narrows the lumen and reduces blood flow.">رسم توضيحي: مقطع طولي في شريان الساق — ترسبات على الجدار تضيّق التجويف وتقلل تدفق الدم.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="ألماً في الساق أو الفخذ يظهر مع المشي ويتوقف مع الراحة، أو برودة القدم أو تغير لونها. وراقب جروحاً لا تلتئم، أو ألماً في القدم عند الراحة أو أثناء النوم." data-en="Pain in the calf or thigh that comes on with walking and eases with rest, or a foot that feels cold or changes colour. Also watch for wounds that will not heal, and pain in the foot at rest or at night.">ألماً في الساق أو الفخذ يظهر مع المشي ويتوقف مع الراحة، أو برودة القدم أو تغير لونها. وراقب جروحاً لا تلتئم، أو ألماً في القدم عند الراحة أو أثناء النوم.</dd></div>
@@ -329,29 +260,10 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">04</span><h3 data-ar="تضيق الشريان السباتي" data-en="Carotid artery stenosis">تضيق الشريان السباتي</h3></div>
         <p class="desc" data-ar="تضيق الشريان السباتي في الرقبة." data-en="Narrowing of the carotid artery in the neck.">تضيق الشريان السباتي في الرقبة.</p>
         <figure class="illus">
-          <svg viewBox="0 0 320 200" role="img" focusable="false" data-ar-aria="رسم تخطيطي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ." data-en-aria="Diagram: the carotid artery in the neck - plaque at the origin of the internal branch that leads to the brain.">
-  <path d="M110 14 C92 14 78 26 72 44 C68 54 68 60 64 66 C56 72 50 78 52 84 C54 88 60 88 60 92 C56 94 56 98 60 100 C56 102 56 106 62 108 C62 116 68 122 80 126 C88 129 94 134 96 144 C98 156 98 166 96 174 C92 182 86 188 78 192 L190 192 C182 186 176 178 174 168 C172 156 172 144 168 132 C162 116 156 110 156 104 C166 88 172 66 168 48 C162 26 136 14 110 14 Z"
-        fill="#ffffff" stroke="#b9cfce" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M140 96 C148 92 152 100 146 104" fill="none" stroke="#cfdedd" stroke-width="2"/>
-  <path d="M132 192 L133 144" fill="none" stroke="#b4513f" stroke-width="9" stroke-linecap="round"/>
-  <path d="M132 192 L133 144" fill="none" stroke="#f6e3df" stroke-width="4" stroke-linecap="round"/>
-  <path d="M133 144 C134 130 135 116 136 104" fill="none" stroke="#b4513f" stroke-width="8" stroke-linecap="round"/>
-  <path d="M133 144 C134 130 135 116 136 104" fill="none" stroke="#f6e3df" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M133 144 C128 132 122 122 114 114 C110 109 108 104 108 99" fill="none" stroke="#b4513f" stroke-width="6.5" stroke-linecap="round"/>
-  <path d="M133 144 C128 132 122 122 114 114 C110 109 108 104 108 99" fill="none" stroke="#f6e3df" stroke-width="3" stroke-linecap="round"/>
-  <path d="M112 116 C107 112 104 108 102 104" fill="none" stroke="#b4513f" stroke-width="4" stroke-linecap="round"/>
-  <ellipse cx="136" cy="136" rx="4" ry="5" fill="#dcbe7e" stroke="#c9a862" stroke-width="1.2"/>
-  <!-- inset -->
-  <circle cx="250" cy="72" r="58" fill="#ffffff" stroke="#b9cfce" stroke-width="2.5"/>
-  <path d="M242 128 L242 98" fill="none" stroke="#b4513f" stroke-width="20" stroke-linecap="round"/>
-  <path d="M242 128 L242 98" fill="none" stroke="#f6e3df" stroke-width="11" stroke-linecap="round"/>
-  <path d="M242 98 C240 78 234 62 226 46" fill="none" stroke="#b4513f" stroke-width="16" stroke-linecap="round"/>
-  <path d="M242 98 C240 78 234 62 226 46" fill="none" stroke="#f6e3df" stroke-width="8" stroke-linecap="round"/>
-  <path d="M242 98 C252 80 262 68 274 56" fill="none" stroke="#b4513f" stroke-width="15" stroke-linecap="round"/>
-  <path d="M242 98 C252 80 262 68 274 56" fill="none" stroke="#f6e3df" stroke-width="7" stroke-linecap="round"/>
-  <path d="M236 88 C233 78 230 70 226 62 C232 62 238 66 241 72 C244 78 244 84 243 90 Z" fill="#dcbe7e" stroke="#c9a862" stroke-width="1.5"/>
-</svg>
-          <figcaption data-ar="رسم تخطيطي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ." data-en="Diagram: the carotid artery in the neck - plaque at the origin of the internal branch that leads to the brain.">رسم تخطيطي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ.</figcaption>
+          <img class="ill" src="illus-04-carotid.webp" width="365" height="720" alt="رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ."
+               data-ar-aria="رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ." data-en-aria="Illustration: the carotid artery in the neck - plaque at the origin of the internal branch that leads to the brain."
+               loading="lazy" decoding="async">
+          <figcaption data-ar="رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ." data-en="Illustration: the carotid artery in the neck - plaque at the origin of the internal branch that leads to the brain.">رسم توضيحي: الشريان السباتي في الرقبة — ترسبات عند أصل الفرع الداخلي المتجه إلى المخ.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="ضعفاً أو تنميلاً مفاجئاً في جانب واحد من الجسم، أو صعوبة في الكلام، أو فقدان رؤية في عين واحدة، ولو لدقائق. هذه الأعراض قد تختفي وحدها، لكنها تحتاج تقييماً سريعاً." data-en="Sudden weakness or numbness on one side of the body, difficulty speaking, or loss of vision in one eye, even if it lasts only minutes. These symptoms can settle on their own, but they still need to be assessed quickly.">ضعفاً أو تنميلاً مفاجئاً في جانب واحد من الجسم، أو صعوبة في الكلام، أو فقدان رؤية في عين واحدة، ولو لدقائق. هذه الأعراض قد تختفي وحدها، لكنها تحتاج تقييماً سريعاً.</dd></div>
@@ -368,18 +280,10 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">05</span><h3 data-ar="تمدد الشريان الأورطي" data-en="Aortic aneurysm">تمدد الشريان الأورطي</h3></div>
         <p class="desc" data-ar="اتساع غير طبيعي في الشريان الأورطي (الأبهر)." data-en="Abnormal widening of the aorta.">اتساع غير طبيعي في الشريان الأورطي (الأبهر).</p>
         <figure class="illus">
-          <svg viewBox="0 0 320 200" role="img" focusable="false" data-ar-aria="رسم تخطيطي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين." data-en-aria="Diagram: the abdominal aorta - a widening in the segment below the kidneys.">
-  <path d="M153 10 L167 10 L167 100 C182 104 190 114 190 128 C190 144 178 156 160 156 C142 156 130 144 130 128 C130 114 138 104 153 100 Z" fill="#f6e3df" stroke="#b4513f" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M152 50 C136 48 122 45 106 42" stroke="#b4513f" stroke-width="7" fill="none" stroke-linecap="round"/>
-  <path d="M168 50 C184 48 198 45 214 42" stroke="#b4513f" stroke-width="7" fill="none" stroke-linecap="round"/>
-  <path d="M98 18 C74 14 58 32 58 52 C58 74 74 88 92 84 C103 82 103 70 98 61 C93 52 93 39 98 30 C101 22 101 19 98 18 Z" fill="#eef5f4" stroke="#b9cfce" stroke-width="2"/>
-  <path d="M222 18 C246 14 262 32 262 52 C262 74 246 88 228 84 C217 82 217 70 222 61 C227 52 227 39 222 30 C219 22 219 19 222 18 Z" fill="#eef5f4" stroke="#b9cfce" stroke-width="2"/>
-  <path d="M155 154 L138 192" stroke="#b4513f" stroke-width="10" stroke-linecap="round"/>
-  <path d="M155 154 L138 192" fill="none" stroke="#f6e3df" stroke-width="4.5" stroke-linecap="round"/>
-  <path d="M165 154 L182 192" stroke="#b4513f" stroke-width="10" stroke-linecap="round"/>
-  <path d="M165 154 L182 192" fill="none" stroke="#f6e3df" stroke-width="4.5" stroke-linecap="round"/>
-</svg>
-          <figcaption data-ar="رسم تخطيطي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين." data-en="Diagram: the abdominal aorta - a widening in the segment below the kidneys.">رسم تخطيطي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين.</figcaption>
+          <img class="ill" src="illus-05-aortic.webp" width="476" height="720" alt="رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين."
+               data-ar-aria="رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين." data-en-aria="Illustration: the abdominal aorta - a widening in the segment below the kidneys."
+               loading="lazy" decoding="async">
+          <figcaption data-ar="رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين." data-en="Illustration: the abdominal aorta - a widening in the segment below the kidneys.">رسم توضيحي: الشريان الأورطي في البطن — اتساع في الجزء الواقع تحت الكليتين.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب" data-en="Watch for">راقب</dt><dd data-ar="كثير من الحالات لا تسبب أعراضاً ويكتشفها الطبيب بالأشعة. راقب أي نبض واضح في البطن أو ألم مستمر في البطن أو الظهر." data-en="Many aneurysms cause no symptoms at all and are found on a scan. Watch for a noticeable pulsation in the abdomen, or persistent pain in the abdomen or back.">كثير من الحالات لا تسبب أعراضاً ويكتشفها الطبيب بالأشعة. راقب أي نبض واضح في البطن أو ألم مستمر في البطن أو الظهر.</dd></div>
@@ -396,25 +300,10 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">06</span><h3 data-ar="منافذ الغسيل الكلوي" data-en="Dialysis access">منافذ الغسيل الكلوي</h3></div>
         <p class="desc" data-ar="تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا)." data-en="Creating and monitoring arteriovenous fistulas for dialysis.">تجهيز ومتابعة منافذ الغسيل الوريدية (الفيستولا).</p>
         <figure class="illus">
-          <svg viewBox="0 0 320 200" role="img" focusable="false" data-ar-aria="رسم تخطيطي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها." data-en-aria="Diagram: dialysis access in the forearm - a join between artery and vein at the wrist, and the vein widening beyond it.">
-  <path d="M28 80 C60 56 110 56 160 62 C200 67 232 71 250 74 C272 66 298 66 308 78 C316 89 316 111 308 122 C298 134 272 134 250 126 C232 129 200 133 160 138 C110 144 60 144 28 120 Z"
-        fill="#ffffff" stroke="#b9cfce" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M250 78 C255 90 255 110 250 122" fill="none" stroke="#cfdedd" stroke-width="2.5"/>
-  <path d="M42 84 C100 80 180 88 238 96" fill="none" stroke="#b4513f" stroke-width="6" stroke-linecap="round"/>
-  <path d="M42 84 C100 80 180 88 238 96" fill="none" stroke="#f6e3df" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M238 96 C248 102 252 112 246 120" fill="none" stroke="#b4513f" stroke-width="6" stroke-linecap="round"/>
-  <path d="M246 120 C236 122 220 120 206 116" fill="none" stroke="#0d5c63" stroke-width="12" stroke-linecap="round"/>
-  <path d="M206 116 C160 111 100 107 50 105" fill="none" stroke="#0d5c63" stroke-width="12" stroke-linecap="round"/>
-  <path d="M206 116 C160 111 100 107 50 105" fill="none" stroke="#eef5f4" stroke-width="5" stroke-linecap="round"/>
-  <path d="M246 120 C236 122 220 120 206 116" fill="none" stroke="#eef5f4" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="246" cy="108" r="13" fill="none" stroke="#0d5c63" stroke-width="2.2" opacity=".4"/>
-  <path d="M148 44 L140 102" stroke="#586a6c" stroke-width="3" stroke-linecap="round"/>
-  <rect x="141" y="94" width="9" height="15" rx="3" fill="#586a6c" transform="rotate(-8 145 101)"/>
-  <path d="M148 44 C166 34 186 30 206 30" fill="none" stroke="#586a6c" stroke-width="3" stroke-linecap="round"/>
-  <path d="M96 96 C102 90 108 90 114 96 C120 102 126 102 132 96" fill="none" stroke="#0d5c63" stroke-width="2.5" stroke-linecap="round" opacity=".45"/>
-  <circle cx="246" cy="118" r="6" fill="#0d5c63"/>
-</svg>
-          <figcaption data-ar="رسم تخطيطي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها." data-en="Diagram: dialysis access in the forearm - a join between artery and vein at the wrist, and the vein widening beyond it.">رسم تخطيطي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها.</figcaption>
+          <img class="ill" src="illus-06-dialysis.webp" width="720" height="248" alt="رسم توضيحي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها."
+               data-ar-aria="رسم توضيحي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها." data-en-aria="Illustration: dialysis access in the forearm - a join between artery and vein at the wrist, and the vein widening beyond it."
+               loading="lazy" decoding="async">
+          <figcaption data-ar="رسم توضيحي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها." data-en="Illustration: dialysis access in the forearm - a join between artery and vein at the wrist, and the vein widening beyond it.">رسم توضيحي: منفذ الغسيل في الساعد — وصلة بين الشريان والوريد عند الرسغ، والوريد يتسع بعدها.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب يومياً" data-en="Check daily">راقب يومياً</dt><dd data-ar="النبض أو الاهتزاز في المنفذ، وسلامة الجلد حوله، وأي تورم أو احمرار أو ألم في الذراع." data-en="The pulse or thrill in the access, the skin around it, and any swelling, redness or pain in the arm.">النبض أو الاهتزاز في المنفذ، وسلامة الجلد حوله، وأي تورم أو احمرار أو ألم في الذراع.</dd></div>
@@ -427,20 +316,10 @@ footer p{margin:0 0 4px}
         <div class="head"><span class="n" aria-hidden="true">07</span><h3 data-ar="القدم السكري" data-en="Diabetic foot">القدم السكري</h3></div>
         <p class="desc" data-ar="تقييم التروية الدموية والتقرحات في القدم." data-en="Assessing the circulation and any ulcers in the foot.">تقييم التروية الدموية والتقرحات في القدم.</p>
         <figure class="illus">
-          <svg viewBox="0 0 320 200" role="img" focusable="false" data-ar-aria="رسم تخطيطي: القدم من الجانب — قرحة أسفل مشط القدم، مع ضيق في الشريان المغذي." data-en-aria="Diagram: the foot from the side - an ulcer under the ball of the foot, with narrowing in the artery that feeds it.">
-  <path d="M96 -6 L134 -6 C131 40 128 74 128 96 C150 104 186 116 214 124 C230 128 240 136 242 146 C244 156 240 162 232 162 L74 162 C64 162 60 152 64 142 C68 130 78 122 90 118 C93 80 94 40 96 -6 Z"
-        fill="#ffffff" stroke="#b9cfce" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M226 130 C228 140 228 150 226 160" fill="none" stroke="#e4eae9" stroke-width="2"/>
-  <path d="M126 106 C152 114 178 122 200 130" fill="none" stroke="#b4513f" stroke-width="8" stroke-linecap="round"/>
-  <path d="M126 106 C152 114 178 122 200 130" fill="none" stroke="#f6e3df" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="M166 116 C172 118 177 120 181 122 C175 124 169 123 164 121 Z" fill="#dcbe7e" stroke="#c9a862" stroke-width="1.2"/>
-  <path d="M181 122 C188 125 194 127 200 130" fill="none" stroke="#b4513f" stroke-width="6" stroke-linecap="round"/>
-  <path d="M181 122 C188 125 194 127 200 130" fill="none" stroke="#f6e3df" stroke-width="2" stroke-linecap="round"/>
-  <rect x="177" y="158.5" width="30" height="6" fill="#ffffff"/>
-  <ellipse cx="192" cy="156" rx="15" ry="7" fill="#f7dcd6" stroke="#a92a1f" stroke-width="2.5"/>
-  <ellipse cx="192" cy="157" rx="8" ry="3.2" fill="#c98d80" opacity=".55"/>
-</svg>
-          <figcaption data-ar="رسم تخطيطي: القدم من الجانب — قرحة أسفل مشط القدم، مع ضيق في الشريان المغذي." data-en="Diagram: the foot from the side - an ulcer under the ball of the foot, with narrowing in the artery that feeds it.">رسم تخطيطي: القدم من الجانب — قرحة أسفل مشط القدم، مع ضيق في الشريان المغذي.</figcaption>
+          <img class="ill" src="illus-07-foot.webp" width="720" height="436" alt="رسم توضيحي: القدم من الجانب — قرحة أسفل مشط القدم، مع ضيق في الشريان المغذي."
+               data-ar-aria="رسم توضيحي: القدم من الجانب — قرحة أسفل مشط القدم، مع ضيق في الشريان المغذي." data-en-aria="Illustration: the foot from the side - an ulcer under the ball of the foot, with narrowing in the artery that feeds it."
+               loading="lazy" decoding="async">
+          <figcaption data-ar="رسم توضيحي: القدم من الجانب — قرحة أسفل مشط القدم، مع ضيق في الشريان المغذي." data-en="Illustration: the foot from the side - an ulcer under the ball of the foot, with narrowing in the artery that feeds it.">رسم توضيحي: القدم من الجانب — قرحة أسفل مشط القدم، مع ضيق في الشريان المغذي.</figcaption>
         </figure>
         <dl class="advice">
           <div><dt data-ar="راقب قدميك كل يوم" data-en="Check your feet daily">راقب قدميك كل يوم</dt><dd data-ar="جروحاً أو فقاعات أو احمراراً أو تصلباً في الجلد أو تغيراً في اللون، وبين الأصابع." data-en="Cuts, blisters, redness, hardened skin or a change in colour, including between the toes.">جروحاً أو فقاعات أو احمراراً أو تصلباً في الجلد أو تغيراً في اللون، وبين الأصابع.</dd></div>
