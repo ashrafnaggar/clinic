@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>د/ أشرف محمد أبوبكر النجار | جراحة الأوعية الدموية بأسيوط</title>
-<meta name="description" content="عيادة د/ أشرف محمد أبوبكر النجار، استشاري جراحة الأوعية الدموية بأسيوط: دوالي الساقين، تجلط الأوردة العميقة، انسداد الشرايين الطرفية، تضيق الشريان السباتي، تمدد الشريان الأورطي، منافذ الغسيل الكلوي، والقدم السكري.">
+<meta name="description" content="عيادة د/ أشرف النجار، استشاري جراحة الأوعية الدموية والقسطرة العلاجية وأستاذ مشارك بكلية الطب بجامعة أسيوط: دوالي الساقين، انسداد الشرايين وإنقاذ الأطراف، تمدد الشريان الأورطي، والقدم السكري.">
 <meta name="theme-color" content="#0d5c63">
 <style>
 :root{
@@ -81,6 +81,22 @@ html[dir="ltr"] .pill{letter-spacing:.13em}
 html[dir="ltr"] .cred .kicker{letter-spacing:.13em}
 .cred h3{margin:6px 0 0;font-size:16.5px;line-height:1.6;font-weight:700}
 .cred .meta{margin:9px 0 0;padding-block-start:9px;border-block-start:1px solid var(--line);font-size:13.5px;color:var(--muted);line-height:1.6}
+
+/* ---------- about / expertise / research ---------- */
+.card{margin-block-start:20px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.prose p{margin:0;font-size:15.5px;line-height:1.85}
+.prose p + p{margin-block-start:12px}
+.ticks{list-style:none;margin:0;padding:0}
+.ticks li{position:relative;padding-inline-start:22px;font-size:15.5px;line-height:1.7}
+.ticks li + li{margin-block-start:10px}
+.ticks li::before{content:"";position:absolute;inset-inline-start:0;top:.66em;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.scho{margin:16px 0 0;font-size:15px;font-weight:700}
+.confs{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.confs li{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--teal);border-radius:14px;padding:14px 16px}
+.conf-name{margin:0;font-size:16px;font-weight:700;line-height:1.6}
+.conf-meta{margin:6px 0 0;font-size:13.5px;color:var(--muted);line-height:1.6}
+.conf-meta .dot{padding-inline:6px;opacity:.55}
+@media (min-width:720px){.ticks{columns:2;column-gap:32px}.ticks li{break-inside:avoid}}
 
 /* ---------- conditions ---------- */
 .conditions{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
@@ -176,12 +192,12 @@ footer p{margin:0 0 4px}
   <section class="hero wrap">
     <div class="herohead">
       <div class="portrait">
-        <img src="portrait-208.webp" srcset="portrait-208.webp 208w, portrait-400.webp 400w" sizes="(min-width:720px) 200px, 104px" width="208" height="260" alt="د/ أشرف محمد أبوبكر النجار، استشاري جراحة الأوعية الدموية" data-ar-alt="د/ أشرف محمد أبوبكر النجار، استشاري جراحة الأوعية الدموية" data-en-alt="Dr. Ashraf Mohamed Abobakr Elnaggar, consultant vascular surgeon" fetchpriority="high" decoding="async">
+        <img src="portrait-208.webp" srcset="portrait-208.webp 208w, portrait-400.webp 400w" sizes="(min-width:720px) 200px, 104px" width="208" height="260" alt="د/ أشرف محمد أبوبكر النجار، استشاري جراحة الأوعية الدموية والقسطرة العلاجية" data-ar-alt="د/ أشرف محمد أبوبكر النجار، استشاري جراحة الأوعية الدموية والقسطرة العلاجية" data-en-alt="Dr. Ashraf Mohamed Abobakr Elnaggar, consultant vascular and endovascular surgeon" fetchpriority="high" decoding="async">
       </div>
       <div class="herotext">
         <p class="pill" data-ar="أسيوط، مصر" data-en="Assiut, Egypt">أسيوط، مصر</p>
         <h1 data-ar="د/ أشرف محمد أبوبكر النجار" data-en="Dr. Ashraf Mohamed Abobakr Elnaggar">د/ أشرف محمد أبوبكر النجار</h1>
-        <p class="role" data-ar="استشاري جراحة الأوعية الدموية" data-en="Consultant Vascular Surgeon">استشاري جراحة الأوعية الدموية</p>
+        <p class="role" data-ar="استشاري جراحة الأوعية الدموية والقسطرة العلاجية" data-en="Consultant Vascular and Endovascular Surgeon">استشاري جراحة الأوعية الدموية والقسطرة العلاجية</p>
       </div>
     </div>
     <div class="cta">
@@ -200,6 +216,32 @@ footer p{margin:0 0 4px}
     </div>
   </section>
 
+  <section class="section wrap" aria-labelledby="about-title">
+    <p class="pill" data-ar="عن الطبيب" data-en="About">عن الطبيب</p>
+    <h2 id="about-title" data-ar="نبذة" data-en="About Dr. Elnaggar">نبذة</h2>
+    <div class="card prose">
+      <p data-ar="استشاري جراحة الأوعية الدموية والقسطرة العلاجية بمستشفيات جامعة أسيوط، وأستاذ م. بكلية الطب. تشمل خبرته في مراكز الإحالة الجامعية جراحات الشريان الأورطي المعقدة، وشرايين الأطراف، والأوردة، ومنافذ الغسيل الكلوي، والشريان السباتي، وإصابات الأوعية الدموية، بالجراحة المفتوحة والقسطرة والتقنيات الهجينة." data-en="Consultant vascular and endovascular surgeon at Assiut University Hospitals and Associate Professor at the Faculty of Medicine. His work in tertiary referral centres covers complex aortic surgery, the arteries of the limbs, veins, dialysis access, the carotid artery and vascular trauma, by open surgery, catheter intervention and hybrid techniques.">استشاري جراحة الأوعية الدموية والقسطرة العلاجية بمستشفيات جامعة أسيوط، وأستاذ م. بكلية الطب. تشمل خبرته في مراكز الإحالة الجامعية جراحات الشريان الأورطي المعقدة، وشرايين الأطراف، والأوردة، ومنافذ الغسيل الكلوي، والشريان السباتي، وإصابات الأوعية الدموية، بالجراحة المفتوحة والقسطرة والتقنيات الهجينة.</p>
+      <p data-ar="عمل كاستشاري جراحات الأوعية الدموية بمستشفى الملك فهد بجدة، مع استمرار عمله بجامعة أسيوط." data-en="He worked as a consultant vascular surgeon at King Fahd Hospital, Jeddah, while his post at Assiut University continued.">عمل كاستشاري جراحات الأوعية الدموية بمستشفى الملك فهد بجدة، مع استمرار عمله بجامعة أسيوط.</p>
+      <p data-ar="مسؤول عن تدريب الأطباء المقيمين والإشراف على رسائل الماجستير والدكتوراة، ومشارك في تطوير خدمة القسطرة العلاجية ومسارات الطوارئ الوعائية ومراجعة الجودة بمستشفيات جامعة أسيوط." data-en="He trains residents and supervises MSc and MD theses, and has taken part in developing the endovascular service, emergency vascular pathways and quality review at Assiut University Hospitals.">مسؤول عن تدريب الأطباء المقيمين والإشراف على رسائل الماجستير والدكتوراة، ومشارك في تطوير خدمة القسطرة العلاجية ومسارات الطوارئ الوعائية ومراجعة الجودة بمستشفيات جامعة أسيوط.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="skills-title">
+    <p class="pill" data-ar="الخبرة والتقنيات" data-en="Expertise and techniques">الخبرة والتقنيات</p>
+    <h2 id="skills-title" data-ar="ما يُعالج بالقسطرة والجراحة" data-en="What is treated by catheter and by surgery">ما يُعالج بالقسطرة والجراحة</h2>
+    <div class="card">
+      <ul class="ticks">
+        <li data-ar="القسطرة العلاجية والدعامات المغطاة للشريان الأورطي (EVAR وTEVAR)" data-en="Endovascular aortic repair with stent grafts (EVAR and TEVAR)">القسطرة العلاجية والدعامات المغطاة للشريان الأورطي (EVAR وTEVAR)</li>
+        <li data-ar="تقنيات CERAB لانسداد الشرايين الحوضية" data-en="CERAB for aortoiliac occlusion">تقنيات CERAB لانسداد الشرايين الحوضية</li>
+        <li data-ar="إعادة تدفق الدم لشرايين الساق" data-en="Revascularisation of the leg arteries">إعادة تدفق الدم لشرايين الساق</li>
+        <li data-ar="إنقاذ الأطراف في نقص التروية المزمن المهدد للطرف (CLTI)" data-en="Limb salvage in chronic limb-threatening ischaemia (CLTI)">إنقاذ الأطراف في نقص التروية المزمن المهدد للطرف (CLTI)</li>
+        <li data-ar="جراحة الشريان السباتي" data-en="Carotid surgery">جراحة الشريان السباتي</li>
+        <li data-ar="منافذ الغسيل الكلوي بالفيستولا والأطواق الصناعية" data-en="Dialysis access with fistulas and grafts">منافذ الغسيل الكلوي بالفيستولا والأطواق الصناعية</li>
+        <li data-ar="التدخلات الوريدية بالقسطرة والحقن الرغوي" data-en="Venous intervention by ablation and foam sclerotherapy">التدخلات الوريدية بالقسطرة والحقن الرغوي</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="section wrap" aria-labelledby="creds-title">
     <p class="pill" data-ar="المؤهلات العلمية" data-en="Academic credentials">المؤهلات العلمية</p>
     <h2 id="creds-title" data-ar="التأهيل العلمي والزمالات" data-en="Degrees, fellowships and academic posts">التأهيل العلمي والزمالات</h2>
@@ -214,8 +256,8 @@ footer p{margin:0 0 4px}
         <p class="meta" data-ar="إيطاليا" data-en="Italy">إيطاليا</p>
       </li>
       <li class="cred">
-        <p class="kicker" data-ar="أستاذ م." data-en="Professorial appointment">أستاذ م.</p>
-        <h3 data-ar="بكلية الطب" data-en="Faculty of Medicine">بكلية الطب</h3>
+        <p class="kicker" data-ar="أستاذ مشارك" data-en="Associate Professor">أستاذ مشارك</p>
+        <h3 data-ar="كلية الطب - جامعة أسيوط" data-en="Faculty of Medicine, Assiut University">كلية الطب - جامعة أسيوط</h3>
         <p class="meta" data-ar="مستشفيات جامعة أسيوط" data-en="Assiut University Hospitals">مستشفيات جامعة أسيوط</p>
       </li>
     </ul>
@@ -398,6 +440,42 @@ footer p{margin:0 0 4px}
       <span data-ar="هذه الإرشادات للتوعية ولا تُغني عن تقييم الطبيب" data-en="This guidance is for awareness only and does not replace assessment by a doctor.">هذه الإرشادات للتوعية ولا تُغني عن تقييم الطبيب</span>
     </p>
   </section>
+  <section class="section wrap" aria-labelledby="research-title">
+    <p class="pill" data-ar="أبحاث ومشاركات علمية" data-en="Research and scientific meetings">أبحاث ومشاركات علمية</p>
+    <h2 id="research-title" data-ar="أبحاث منشورة ومشاركات دولية" data-en="Published research and international meetings">أبحاث منشورة ومشاركات دولية</h2>
+    <div class="card prose">
+      <p data-ar="أبحاث منشورة في مجلات دولية عن علاج دوالي الساقين بالقسطرة، ونقص التروية المزمن المهدد للطرف، والقدم السكري، ومنافذ الغسيل الكلوي. ومشاركات في مؤتمرات الأوعية الدموية الدولية، منها LINC في لايبزيغ وCharing Cross في لندن، والمؤتمر المصري للأوعية الدموية (EVES)." data-en="Published research in international journals on endovenous treatment of varicose veins, chronic limb-threatening ischaemia, the diabetic foot and dialysis access, with presentations at international vascular meetings including LINC in Leipzig, the Charing Cross Symposium in London and the Egyptian Vascular and Endovascular Society (EVES).">أبحاث منشورة في مجلات دولية عن علاج دوالي الساقين بالقسطرة، ونقص التروية المزمن المهدد للطرف، والقدم السكري، ومنافذ الغسيل الكلوي. ومشاركات في مؤتمرات الأوعية الدموية الدولية، منها LINC في لايبزيغ وCharing Cross في لندن، والمؤتمر المصري للأوعية الدموية (EVES).</p>
+    </div>
+    <p class="scho"><a href="https://scholar.google.com/citations?user=HSSa1-4AAAAJ" target="_blank" rel="noopener noreferrer"><span data-ar="قائمة الأبحاث على Google Scholar" data-en="Publications on Google Scholar">قائمة الأبحاث على Google Scholar</span></a></p>
+  </section>
+
+  <section class="section wrap" aria-labelledby="conf-title">
+    <p class="pill" data-ar="المؤتمرات" data-en="Conferences">المؤتمرات</p>
+    <h2 id="conf-title" data-ar="المؤتمرات والمشاركات العلمية" data-en="Conferences and scientific meetings">المؤتمرات والمشاركات العلمية</h2>
+    <ul class="confs">
+      <li>
+        <p class="conf-name" data-ar="المؤتمر المصري للأوعية الدموية (EVES)" data-en="Egyptian Vascular and Endovascular Summit (EVES)">المؤتمر المصري للأوعية الدموية (EVES)</p>
+        <p class="conf-meta"><span data-ar="القاهرة" data-en="Cairo">القاهرة</span><span class="dot" aria-hidden="true">·</span><span>2026</span><span class="dot" aria-hidden="true">·</span><span data-ar="حضور" data-en="Attendee">حضور</span></p>
+      </li>
+      <li>
+        <p class="conf-name" data-ar="ريد سي تروما (Red Sea Trauma)" data-en="Red Sea Trauma">ريد سي تروما (Red Sea Trauma)</p>
+        <p class="conf-meta"><span>2024</span></p>
+      </li>
+      <li>
+        <p class="conf-name" data-ar="ندوة تشارينج كروس (Charing Cross, CX)" data-en="Charing Cross (CX) Symposium">ندوة تشارينج كروس (Charing Cross, CX)</p>
+        <p class="conf-meta"><span>2023</span></p>
+      </li>
+      <li>
+        <p class="conf-name" data-ar="جمعية الأوعية الدموية العربية (Pan Arab Vascular Society)" data-en="Pan Arab Vascular Society">جمعية الأوعية الدموية العربية (Pan Arab Vascular Society)</p>
+        <p class="conf-meta"><span>2023</span></p>
+      </li>
+      <li>
+        <p class="conf-name" data-ar="الدورة التداخلية في لايبزيغ (LINC)" data-en="Leipzig Interventional Course (LINC)">الدورة التداخلية في لايبزيغ (LINC)</p>
+        <p class="conf-meta"><span>2019</span><span class="dot" aria-hidden="true">·</span><span data-ar="متحدث" data-en="Presenter">متحدث</span></p>
+      </li>
+    </ul>
+  </section>
+
   <section class="section wrap" aria-labelledby="clinic-title">
     <p class="pill" data-ar="العيادة" data-en="The clinic">العيادة</p>
     <h2 id="clinic-title" data-ar="مكان العيادة والمواعيد" data-en="Where we are, and when we see patients">مكان العيادة والمواعيد</h2>
@@ -471,6 +549,48 @@ footer p{margin:0 0 4px}
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.24 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01s-.43.06-.66.31c-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
 </a>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "@id": "https://ashrafnaggar.github.io/clinic/#physician",
+  "name": "د/ أشرف محمد أبوبكر النجار",
+  "alternateName": "Dr. Ashraf Mohamed Abobakr Elnaggar",
+  "jobTitle": "Consultant Vascular and Endovascular Surgeon",
+  "medicalSpecialty": "Cardiovascular",
+  "url": "https://ashrafnaggar.github.io/clinic/",
+  "image": "https://ashrafnaggar.github.io/clinic/portrait-400.webp",
+  "telephone": "+201066721298",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "برج الشيماء، ميدان المحطة، الدور الأرضي، بجوار صيدلية الشيماء",
+    "addressLocality": "أسيوط",
+    "addressRegion": "أسيوط",
+    "addressCountry": "EG"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Saturday", "Sunday", "Monday"],
+    "opens": "15:00",
+    "closes": "18:00"
+  }],
+  "affiliation": {
+    "@type": "Organization",
+    "name": "مستشفيات جامعة أسيوط",
+    "alternateName": "Assiut University Hospitals"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Perugia"
+  },
+  "knowsLanguage": ["ar", "en"],
+  "sameAs": [
+    "https://www.linkedin.com/in/ashraf-elnaggar-6a9a331aa",
+    "https://scholar.google.com/citations?user=HSSa1-4AAAAJ",
+    "https://www.youtube.com/@ashrafel-naggar304"
+  ]
+}
+</script>
 <script>
 (function(){
   var html=document.documentElement;
